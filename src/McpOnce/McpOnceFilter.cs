@@ -14,6 +14,29 @@ public sealed class McpOnceFilter(CallLedger ledger, McpOnceOptions options)
     /// <summary>Set to true in <c>_meta</c> of a result that was replayed from the ledger instead of executed.</summary>
     public const string ReplayedMetaKey = "io.github.amirk-s.mcponce/replayed";
 
+    /// <summary>
+    /// Set in <c>_meta</c> of each guarded tool in <c>tools/list</c> (value: its effect class), so a client knows
+    /// which tools are safe to retry with the same key.
+    /// </summary>
+    public const string EffectMetaKey = "io.github.amirk-s.mcponce/effect";
+
+    /// <summary>Marks guarded tools in the <c>tools/list</c> result.</summary>
+    public static McpRequestHandler<ListToolsRequestParams, ListToolsResult> AdvertiseGuardedTools(McpRequestHandler<ListToolsRequestParams, ListToolsResult> next) =>
+        async (context, ct) =>
+        {
+            var result = await next(context, ct);
+            var collection = context.Server.ServerOptions.ToolCollection;
+            foreach (var tool in result.Tools)
+            {
+                McpServerTool? server = null;
+                if (collection?.TryGetPrimitive(tool.Name, out server) != true) continue;
+                if (server!.Metadata.OfType<IdempotentAttribute>().FirstOrDefault() is not { } attr) continue;
+                tool.Meta ??= new JsonObject();
+                tool.Meta[EffectMetaKey] = attr.Effect.ToString();
+            }
+            return result;
+        };
+
     public McpRequestHandler<CallToolRequestParams, CallToolResult> Wrap(McpRequestHandler<CallToolRequestParams, CallToolResult> next) =>
         async (context, ct) =>
         {
@@ -87,16 +110,16 @@ public sealed class McpOnceFilter(CallLedger ledger, McpOnceOptions options)
     async Task RenewWhileRunningAsync(CallId id, long fence, CancellationToken ct)
     {
         if (options.HeartbeatInterval <= TimeSpan.Zero) return;
-        try
+        while (!ct.IsCancellationRequested)
         {
-            while (true)
+            try
             {
                 await Task.Delay(options.HeartbeatInterval, ct);
-                if (!await ledger.RenewAsync(id, fence, options.Lease, ct)) return; // fenced out
+                if (!await ledger.RenewAsync(id, fence, options.Lease, ct)) return; // fenced out: stop
             }
+            catch (OperationCanceledException) { return; }
+            catch (Exception) { /* a transient database error: try again next beat; if it lasts, the lease lapses and fencing takes over */ }
         }
-        catch (OperationCanceledException) { }
-        catch (Exception) { /* database unreachable: stop renewing; the lease lapses and fencing takes over */ }
     }
 
     static CallToolResult Refuse(CallClaim claim, string key) => claim.Kind switch

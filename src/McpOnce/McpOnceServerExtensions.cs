@@ -19,7 +19,7 @@ public static class McpOnceServerExtensions
         builder.Services.AddSingleton<McpOnceFilter>();
         builder.Services.AddScoped<IdempotentCall>();
         builder.Services.Configure<ModelContextProtocol.Server.McpServerOptions>(o => o.ScopeRequests = true);
-        return builder.WithRequestFilters(f => f.AddCallToolFilter(next =>
+        return builder.WithRequestFilters(f => f.AddListToolsFilter(McpOnceFilter.AdvertiseGuardedTools).AddCallToolFilter(next =>
         {
             McpOnceFilter? filter = null;
             var wrapped = (ModelContextProtocol.Server.McpRequestHandler<ModelContextProtocol.Protocol.CallToolRequestParams, ModelContextProtocol.Protocol.CallToolResult>?)null;

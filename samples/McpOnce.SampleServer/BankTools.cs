@@ -64,7 +64,7 @@ public sealed class BankTools(NpgsqlDataSource db, IHttpClientFactory http, Idem
 
         await Faults.PauseAsync(ct);
         Faults.At("charge_card", "after-effect");
-        return $"charge {charge!.Id}: {amountCents} cents on {card}";
+        return $"charge {charge!.Id}: {amountCents} cents on {card} (provider request {charge.Request})";
     }
 
     [McpServerTool(Name = "send_sms"), Description("Sends a text message through a provider that cannot deduplicate.")]
@@ -75,6 +75,10 @@ public sealed class BankTools(NpgsqlDataSource db, IHttpClientFactory http, Idem
         await Faults.PauseAsync(ct);
 
         using var response = await http.CreateClient().PostAsJsonAsync(Environment.GetEnvironmentVariable("SMS_URL") + "/sms", new { to, text }, ct);
+        // A 4xx is a refusal: nothing was sent, so McpOnce may let a retry run again.
+        // A 5xx or a timeout could mean "sent, then failed": the outcome is unknown.
+        if ((int)response.StatusCode is >= 400 and < 500)
+            throw new EffectNotPerformedException($"SMS provider refused the message ({(int)response.StatusCode}).");
         response.EnsureSuccessStatusCode();
 
         await Faults.PauseAsync(ct);
@@ -82,5 +86,5 @@ public sealed class BankTools(NpgsqlDataSource db, IHttpClientFactory http, Idem
         return $"sms sent to {to}";
     }
 
-    sealed record ChargeResponse(string Id);
+    sealed record ChargeResponse(string Id, int Request);
 }

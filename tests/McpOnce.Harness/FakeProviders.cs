@@ -18,13 +18,19 @@ public sealed class FakeProviders : IAsyncDisposable
 {
     readonly WebApplication _app;
     readonly ConcurrentDictionary<string, string> _chargesByKey = new();
-    int _chargeRequests, _sms;
+    int _chargeRequests, _sms, _failCharges, _smsStatus;
     TimeSpan _chargeDelay;
 
     public string Url { get; private set; } = "";
     public int Charges => _chargesByKey.Count;
     public int ChargeRequests => _chargeRequests;
     public int SmsSent => _sms;
+
+    /// <summary>The next <paramref name="count"/> charge requests answer 500 without charging.</summary>
+    public void FailNextCharges(int count) => _failCharges = count;
+
+    /// <summary>The next SMS request answers this status without sending (400: refused; 500: the caller cannot tell).</summary>
+    public void FailNextSms(int status) => _smsStatus = status;
 
     /// <summary>Makes every charge request wait, so a test can push a call past its lease.</summary>
     public void SetChargeDelay(TimeSpan delay) => _chargeDelay = delay;
@@ -41,14 +47,17 @@ public sealed class FakeProviders : IAsyncDisposable
 
         app.MapPost("/charges", async (HttpRequest req) =>
         {
-            Interlocked.Increment(ref providers._chargeRequests);
+            var request = Interlocked.Increment(ref providers._chargeRequests);
+            if (Interlocked.Decrement(ref providers._failCharges) >= 0) return Results.StatusCode(500);
             if (providers._chargeDelay > TimeSpan.Zero) await Task.Delay(providers._chargeDelay);
             var key = req.Headers["Idempotency-Key"].ToString();
             var id = providers._chargesByKey.GetOrAdd(key, _ => "ch_" + Guid.NewGuid().ToString("N")[..12]);
-            return Results.Json(new { id });
+            return Results.Json(new { id, request }); // request: which HTTP request produced this answer
         });
         app.MapPost("/sms", () =>
         {
+            var status = Interlocked.Exchange(ref providers._smsStatus, 0);
+            if (status != 0) return Results.StatusCode(status);
             Interlocked.Increment(ref providers._sms);
             return Results.Ok();
         });
@@ -64,6 +73,8 @@ public sealed class FakeProviders : IAsyncDisposable
         _chargeRequests = 0;
         _sms = 0;
         _chargeDelay = TimeSpan.Zero;
+        _failCharges = 0;
+        _smsStatus = 0;
     }
 
     public async ValueTask DisposeAsync() => await _app.DisposeAsync();

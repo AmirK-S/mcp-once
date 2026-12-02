@@ -49,14 +49,25 @@ public static class Fingerprint
                 w.WriteEndArray();
                 break;
             case JsonValueKind.Number:
-                // 1, 1.0 and 1e0 are the same argument.
-                w.WriteRawValue(e.TryGetInt64(out var l) ? l.ToString(System.Globalization.CultureInfo.InvariantCulture)
-                                                          : e.GetDouble().ToString("R", System.Globalization.CultureInfo.InvariantCulture));
+                w.WriteRawValue(CanonicalNumber(e.GetRawText()));
                 break;
             default:
                 e.WriteTo(w);
                 break;
         }
+    }
+
+    /// <summary>
+    /// 1, 1.0 and 1e0 are the same argument; 12345678901234567890 and 12345678901234567891 are not.
+    /// Exact decimal arithmetic (no double rounding); beyond decimal's range, the raw text is kept as is.
+    /// </summary>
+    static string CanonicalNumber(string raw)
+    {
+        if (!decimal.TryParse(raw, System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var d))
+            return raw;
+        var s = d.ToString(System.Globalization.CultureInfo.InvariantCulture);
+        if (s.Contains('.')) s = s.TrimEnd('0').TrimEnd('.');
+        return s == "-0" ? "0" : s;
     }
 
     /// <summary>Key forwarded downstream: stable across instances and retries, distinct per caller and tool.</summary>

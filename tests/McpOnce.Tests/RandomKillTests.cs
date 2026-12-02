@@ -22,6 +22,7 @@ public class RandomKillTests(BedFixture f)
             if (tool == Tool.SendSms)
             {
                 Assert.InRange(r.Effects, 0, 1);
+                Assert.True(r.Outcome != ClientOutcome.Failed, $"run {i}: {r.Error}");
                 if (r.Outcome is ClientOutcome.Success or ClientOutcome.Replayed) Assert.Equal(1, r.Effects);
             }
             else

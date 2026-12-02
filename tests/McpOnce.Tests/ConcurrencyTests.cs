@@ -106,6 +106,8 @@ public class ConcurrencyTests(BedFixture f)
 
         Assert.Equal(2, f.Bed.Providers.ChargeRequests); // both executions reached the provider...
         Assert.Equal(1, f.Bed.Providers.Charges);        // ...which kept one charge, thanks to the derived key
-        Assert.Single(results.Select(Text).Distinct());   // and the stalled owner's answer is the winner's
+        // The stored answer is the takeover's (provider request 2), and the stalled owner's client gets it too:
+        // without the fence, the stalled owner finishing first would have stored its own (request 1).
+        Assert.All(results, r => Assert.Contains("(provider request 2)", Text(r)));
     }
 }

@@ -49,7 +49,7 @@ public sealed class CallClaim : IAsyncDisposable
 /// <summary>
 /// The durable record of guarded calls, in Postgres, shared by every server instance.
 /// States: claimed (external call owned, effect not started or keyed), executing (unkeyed effect started),
-/// completed (result stored), unknown (unkeyed executor died mid-effect).
+/// released (failed, safe to run again), completed (result stored), unknown (unkeyed executor died mid-effect).
 /// </summary>
 public sealed class CallLedger(NpgsqlDataSource dataSource, string table = "mcponce_calls")
 {
@@ -180,8 +180,9 @@ public sealed class CallLedger(NpgsqlDataSource dataSource, string table = "mcpo
             }
         }
 
+        // Rows are never deleted while a call is open, so the row the INSERT collided with is still there.
         var row = (await ReadAsync(conn, tx, id, forUpdate: true, ct))!;
-        if (row.Fingerprint != fingerprint || row.State is "completed" or "unknown" || row.LeaseAlive)
+        if (row.Fingerprint != fingerprint || row.State is "completed" or "unknown" || (row.LeaseAlive && row.State != "released"))
         {
             await tx.CommitAsync(ct);
             return Classify(row, fingerprint);
@@ -196,7 +197,7 @@ public sealed class CallLedger(NpgsqlDataSource dataSource, string table = "mcpo
         }
 
         await using (var takeover = new NpgsqlCommand($"""
-            UPDATE {_t} SET fence = fence + 1, lease_until = clock_timestamp() + $3
+            UPDATE {_t} SET fence = fence + 1, lease_until = clock_timestamp() + $3, state = $4
             WHERE scope = $1 AND key = $2
             RETURNING fence
             """, conn, tx))
@@ -204,6 +205,7 @@ public sealed class CallLedger(NpgsqlDataSource dataSource, string table = "mcpo
             takeover.Parameters.AddWithValue(id.Scope);
             takeover.Parameters.AddWithValue(id.Key);
             takeover.Parameters.AddWithValue(lease);
+            takeover.Parameters.AddWithValue(effect == EffectClass.UnkeyedExternal ? "executing" : "claimed");
             var fence = (long)(await takeover.ExecuteScalarAsync(ct))!;
             await tx.CommitAsync(ct);
             return new CallClaim(ClaimKind.Acquired, fence);
@@ -245,11 +247,15 @@ public sealed class CallLedger(NpgsqlDataSource dataSource, string table = "mcpo
         return await cmd.ExecuteNonQueryAsync(ct) == 1;
     }
 
-    /// <summary>The tool failed without a known effect: let the next retry run it again at once.</summary>
+    /// <summary>
+    /// The tool failed and running it again is safe: the next claim takes the call over at once, with fence + 1.
+    /// The row is kept (not deleted) so the fence keeps growing and an old owner can never match it again.
+    /// </summary>
     public async Task ReleaseAsync(CallId id, long fence, CancellationToken ct = default)
     {
         await using var cmd = dataSource.CreateCommand($"""
-            DELETE FROM {_t} WHERE scope = $1 AND key = $2 AND fence = $3 AND state IN ('claimed', 'executing')
+            UPDATE {_t} SET state = 'released', lease_until = NULL
+            WHERE scope = $1 AND key = $2 AND fence = $3 AND state IN ('claimed', 'executing')
             """);
         cmd.Parameters.AddWithValue(id.Scope);
         cmd.Parameters.AddWithValue(id.Key);

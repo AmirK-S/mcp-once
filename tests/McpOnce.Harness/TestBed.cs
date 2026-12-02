@@ -92,7 +92,8 @@ public sealed class TestBed : IAsyncDisposable
     /// A client that sends its first attempt to the first instance and fails over to the next one when an
     /// attempt fails, the way a load balancer stops routing to a dead pod.
     /// </summary>
-    public static OnceToolCaller Caller(IReadOnlyList<ServerProcess> instances, OnceRetryOptions? retry = null)
+    /// <param name="retryUnguarded">Retry even tools the server does not advertise as guarded: the naive client of the baseline.</param>
+    public static OnceToolCaller Caller(IReadOnlyList<ServerProcess> instances, bool retryUnguarded = false)
     {
         var next = 0;
         return new OnceToolCaller(async ct =>
@@ -105,7 +106,7 @@ public sealed class TestBed : IAsyncDisposable
                 TransportMode = HttpTransportMode.StreamableHttp,
             });
             return await McpClient.CreateAsync(transport, cancellationToken: ct);
-        }, retry ?? new OnceRetryOptions { MaxAttempts = 200, InitialDelay = TimeSpan.FromMilliseconds(20), MaxDelay = TimeSpan.FromMilliseconds(200) });
+        }, new OnceRetryOptions { MaxAttempts = 200, InitialDelay = TimeSpan.FromMilliseconds(20), MaxDelay = TimeSpan.FromMilliseconds(200), RetryUnguardedTools = retryUnguarded });
     }
 
     public async ValueTask DisposeAsync()

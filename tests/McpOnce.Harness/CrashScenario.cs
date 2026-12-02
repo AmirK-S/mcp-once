@@ -21,7 +21,7 @@ public static class CrashScenario
         var crashAt = point == "none" ? null : $"{tool.Name()}:{point}";
         await using var a = await ServerProcess.StartAsync(bed.ServerEnvironment(mcpOnce, lease, crashAt));
         await using var b = await ServerProcess.StartAsync(bed.ServerEnvironment(mcpOnce, lease));
-        await using var caller = TestBed.Caller([a, b]);
+        await using var caller = TestBed.Caller([a, b], retryUnguarded: !mcpOnce);
         return await CallAndCountAsync(bed, caller, tool, point, mcpOnce);
     }
 
@@ -62,7 +62,7 @@ public static class RandomKill
         var lease = TimeSpan.FromMilliseconds(500);
         await using var a = await ServerProcess.StartAsync(bed.ServerEnvironment(mcpOnce, lease, toolDelayMs: ToolDelayMs));
         await using var b = await ServerProcess.StartAsync(bed.ServerEnvironment(mcpOnce, lease, toolDelayMs: ToolDelayMs));
-        await using var caller = TestBed.Caller([a, b]);
+        await using var caller = TestBed.Caller([a, b], retryUnguarded: !mcpOnce);
 
         // The tool pauses ToolDelayMs before and after its effect; kill anywhere in roughly that window.
         var killAfter = TimeSpan.FromMilliseconds(rng.Next(0, 3 * ToolDelayMs));
