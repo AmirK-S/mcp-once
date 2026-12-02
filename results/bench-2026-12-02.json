@@ -8,7 +8,8 @@
     "dotnet": ".NET 10.0.15",
     "postgres": "17.12 (Docker, postgres:17-alpine)",
     "mcpSdk": "2.4.0.0",
-    "durationMinutes": 12.5
+    "durationMinutes": 11.8,
+    "loadAverageAfterLatency": "7.32 7.39 8.67"
   },
   "matrixReps": 5,
   "randomKills": 40,
@@ -20,7 +21,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.8601400",
+      "Elapsed": "00:00:00.3140248",
       "Error": null
     },
     {
@@ -30,7 +31,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:04.4871568",
+      "Elapsed": "00:00:00.1848387",
       "Error": null
     },
     {
@@ -40,7 +41,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.2393704",
+      "Elapsed": "00:00:00.1602138",
       "Error": null
     },
     {
@@ -50,7 +51,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.2345923",
+      "Elapsed": "00:00:00.1688423",
       "Error": null
     },
     {
@@ -60,7 +61,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.2305985",
+      "Elapsed": "00:00:00.1610627",
       "Error": null
     },
     {
@@ -70,7 +71,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.4126146",
+      "Elapsed": "00:00:00.3079021",
       "Error": null
     },
     {
@@ -80,7 +81,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3049640",
+      "Elapsed": "00:00:00.3333278",
       "Error": null
     },
     {
@@ -90,7 +91,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2942090",
+      "Elapsed": "00:00:00.3323650",
       "Error": null
     },
     {
@@ -100,7 +101,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2922164",
+      "Elapsed": "00:00:00.3119958",
       "Error": null
     },
     {
@@ -110,7 +111,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2950925",
+      "Elapsed": "00:00:00.3621911",
       "Error": null
     },
     {
@@ -120,7 +121,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3258339",
+      "Elapsed": "00:00:00.4570940",
       "Error": null
     },
     {
@@ -130,7 +131,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3185664",
+      "Elapsed": "00:00:00.3468481",
       "Error": null
     },
     {
@@ -140,7 +141,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3184310",
+      "Elapsed": "00:00:00.3427236",
       "Error": null
     },
     {
@@ -150,7 +151,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3135124",
+      "Elapsed": "00:00:00.3650278",
       "Error": null
     },
     {
@@ -160,7 +161,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3368502",
+      "Elapsed": "00:00:00.3507583",
       "Error": null
     },
     {
@@ -170,7 +171,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3235581",
+      "Elapsed": "00:00:00.3502264",
       "Error": null
     },
     {
@@ -180,7 +181,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3259340",
+      "Elapsed": "00:00:00.3619310",
       "Error": null
     },
     {
@@ -190,7 +191,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.5839181",
+      "Elapsed": "00:00:00.3470233",
       "Error": null
     },
     {
@@ -200,7 +201,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.4080007",
+      "Elapsed": "00:00:00.3581061",
       "Error": null
     },
     {
@@ -210,7 +211,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3175610",
+      "Elapsed": "00:00:00.3454748",
       "Error": null
     },
     {
@@ -220,7 +221,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1868325",
+      "Elapsed": "00:00:00.2305675",
       "Error": null
     },
     {
@@ -230,7 +231,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1534617",
+      "Elapsed": "00:00:00.1572293",
       "Error": null
     },
     {
@@ -240,7 +241,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1468475",
+      "Elapsed": "00:00:00.2215394",
       "Error": null
     },
     {
@@ -250,7 +251,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1697688",
+      "Elapsed": "00:00:00.1545409",
       "Error": null
     },
     {
@@ -260,7 +261,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1746532",
+      "Elapsed": "00:00:00.1555695",
       "Error": null
     },
     {
@@ -270,7 +271,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2847595",
+      "Elapsed": "00:00:00.3003623",
       "Error": null
     },
     {
@@ -280,7 +281,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2898490",
+      "Elapsed": "00:00:00.2955167",
       "Error": null
     },
     {
@@ -290,7 +291,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3682888",
+      "Elapsed": "00:00:00.2920703",
       "Error": null
     },
     {
@@ -300,7 +301,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.4159305",
+      "Elapsed": "00:00:00.2923386",
       "Error": null
     },
     {
@@ -310,7 +311,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.4421010",
+      "Elapsed": "00:00:00.3011226",
       "Error": null
     },
     {
@@ -320,7 +321,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.5689322",
+      "Elapsed": "00:00:00.3240920",
       "Error": null
     },
     {
@@ -330,7 +331,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3260508",
+      "Elapsed": "00:00:00.3190459",
       "Error": null
     },
     {
@@ -340,7 +341,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3434307",
+      "Elapsed": "00:00:00.3114417",
       "Error": null
     },
     {
@@ -350,7 +351,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3295673",
+      "Elapsed": "00:00:00.3310319",
       "Error": null
     },
     {
@@ -360,7 +361,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3233227",
+      "Elapsed": "00:00:00.3201393",
       "Error": null
     },
     {
@@ -370,7 +371,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3300323",
+      "Elapsed": "00:00:00.3199538",
       "Error": null
     },
     {
@@ -380,7 +381,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3283444",
+      "Elapsed": "00:00:00.3270176",
       "Error": null
     },
     {
@@ -390,7 +391,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3198897",
+      "Elapsed": "00:00:00.3434500",
       "Error": null
     },
     {
@@ -400,7 +401,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3180573",
+      "Elapsed": "00:00:00.7439055",
       "Error": null
     },
     {
@@ -410,7 +411,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3204187",
+      "Elapsed": "00:00:00.3485365",
       "Error": null
     },
     {
@@ -420,7 +421,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1696951",
+      "Elapsed": "00:00:00.1586006",
       "Error": null
     },
     {
@@ -430,7 +431,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1457913",
+      "Elapsed": "00:00:00.1603618",
       "Error": null
     },
     {
@@ -440,7 +441,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1410026",
+      "Elapsed": "00:00:00.1569642",
       "Error": null
     },
     {
@@ -450,7 +451,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1449837",
+      "Elapsed": "00:00:00.1715620",
       "Error": null
     },
     {
@@ -460,7 +461,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1426807",
+      "Elapsed": "00:00:00.1614542",
       "Error": null
     },
     {
@@ -470,7 +471,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2867844",
+      "Elapsed": "00:00:00.3052738",
       "Error": null
     },
     {
@@ -480,7 +481,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2929557",
+      "Elapsed": "00:00:00.3117613",
       "Error": null
     },
     {
@@ -490,7 +491,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3963870",
+      "Elapsed": "00:00:00.3060266",
       "Error": null
     },
     {
@@ -500,7 +501,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2769038",
+      "Elapsed": "00:00:00.3057623",
       "Error": null
     },
     {
@@ -510,7 +511,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2842303",
+      "Elapsed": "00:00:00.3130872",
       "Error": null
     },
     {
@@ -520,7 +521,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3115926",
+      "Elapsed": "00:00:00.3573042",
       "Error": null
     },
     {
@@ -530,7 +531,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3133794",
+      "Elapsed": "00:00:00.3421520",
       "Error": null
     },
     {
@@ -540,7 +541,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.5781478",
+      "Elapsed": "00:00:00.3636592",
       "Error": null
     },
     {
@@ -550,7 +551,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.5505024",
+      "Elapsed": "00:00:00.3401559",
       "Error": null
     },
     {
@@ -560,7 +561,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.4329641",
+      "Elapsed": "00:00:00.3617925",
       "Error": null
     },
     {
@@ -570,7 +571,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.5821458",
+      "Elapsed": "00:00:00.3633339",
       "Error": null
     },
     {
@@ -580,7 +581,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.5278031",
+      "Elapsed": "00:00:00.3422269",
       "Error": null
     },
     {
@@ -590,7 +591,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.4293172",
+      "Elapsed": "00:00:00.3439579",
       "Error": null
     },
     {
@@ -600,7 +601,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3711156",
+      "Elapsed": "00:00:00.3344010",
       "Error": null
     },
     {
@@ -610,7 +611,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3823698",
+      "Elapsed": "00:00:00.3535480",
       "Error": null
     },
     {
@@ -620,7 +621,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1623028",
+      "Elapsed": "00:00:00.1879167",
       "Error": null
     },
     {
@@ -630,7 +631,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1627309",
+      "Elapsed": "00:00:00.2309017",
       "Error": null
     },
     {
@@ -640,7 +641,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1639626",
+      "Elapsed": "00:00:00.1743153",
       "Error": null
     },
     {
@@ -650,7 +651,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1668128",
+      "Elapsed": "00:00:00.1801993",
       "Error": null
     },
     {
@@ -660,7 +661,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1698635",
+      "Elapsed": "00:00:00.1786841",
       "Error": null
     },
     {
@@ -670,7 +671,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3488546",
+      "Elapsed": "00:00:00.3867136",
       "Error": null
     },
     {
@@ -680,7 +681,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3361067",
+      "Elapsed": "00:00:00.3676891",
       "Error": null
     },
     {
@@ -690,7 +691,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3417682",
+      "Elapsed": "00:00:00.4075005",
       "Error": null
     },
     {
@@ -700,7 +701,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3356962",
+      "Elapsed": "00:00:00.3926499",
       "Error": null
     },
     {
@@ -710,7 +711,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3397952",
+      "Elapsed": "00:00:00.3521105",
       "Error": null
     },
     {
@@ -720,7 +721,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3380940",
+      "Elapsed": "00:00:00.3607534",
       "Error": null
     },
     {
@@ -730,7 +731,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3486030",
+      "Elapsed": "00:00:00.8399340",
       "Error": null
     },
     {
@@ -740,7 +741,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3443995",
+      "Elapsed": "00:00:00.3532959",
       "Error": null
     },
     {
@@ -750,7 +751,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.4689157",
+      "Elapsed": "00:00:00.3386247",
       "Error": null
     },
     {
@@ -760,17 +761,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.4619599",
-      "Error": null
-    },
-    {
-      "Tool": "Transfer",
-      "CrashPoint": "after-commit",
-      "McpOnce": true,
-      "Effects": 1,
-      "Outcome": "Replayed",
-      "Attempts": 2,
-      "Elapsed": "00:00:00.3511602",
+      "Elapsed": "00:00:00.3510931",
       "Error": null
     },
     {
@@ -780,7 +771,7 @@
       "Effects": 1,
       "Outcome": "Replayed",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3516240",
+      "Elapsed": "00:00:00.3486727",
       "Error": null
     },
     {
@@ -790,7 +781,7 @@
       "Effects": 1,
       "Outcome": "Replayed",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3483641",
+      "Elapsed": "00:00:00.3650286",
       "Error": null
     },
     {
@@ -800,7 +791,7 @@
       "Effects": 1,
       "Outcome": "Replayed",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3467410",
+      "Elapsed": "00:00:00.4825965",
       "Error": null
     },
     {
@@ -810,7 +801,17 @@
       "Effects": 1,
       "Outcome": "Replayed",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3764536",
+      "Elapsed": "00:00:00.3810211",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "after-commit",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Replayed",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3482181",
       "Error": null
     },
     {
@@ -820,7 +821,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1967546",
+      "Elapsed": "00:00:00.1963592",
       "Error": null
     },
     {
@@ -830,7 +831,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.2210597",
+      "Elapsed": "00:00:00.2257293",
       "Error": null
     },
     {
@@ -840,7 +841,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1917292",
+      "Elapsed": "00:00:00.2093496",
       "Error": null
     },
     {
@@ -850,7 +851,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1910760",
+      "Elapsed": "00:00:00.2341612",
       "Error": null
     },
     {
@@ -860,7 +861,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1923407",
+      "Elapsed": "00:00:00.2099829",
       "Error": null
     },
     {
@@ -870,47 +871,87 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 8,
-      "Elapsed": "00:00:01.5516791",
+      "Elapsed": "00:00:01.3499680",
       "Error": null
     },
     {
       "Tool": "ChargeCard",
       "CrashPoint": "before-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.3890148",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "before-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.3542119",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "before-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.3661985",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "before-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.3573947",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.3869477",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.4112697",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.3874875",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-effect",
       "McpOnce": true,
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 7,
-      "Elapsed": "00:00:01.2938783",
-      "Error": null
-    },
-    {
-      "Tool": "ChargeCard",
-      "CrashPoint": "before-effect",
-      "McpOnce": true,
-      "Effects": 1,
-      "Outcome": "Success",
-      "Attempts": 8,
-      "Elapsed": "00:00:01.3166445",
-      "Error": null
-    },
-    {
-      "Tool": "ChargeCard",
-      "CrashPoint": "before-effect",
-      "McpOnce": true,
-      "Effects": 1,
-      "Outcome": "Success",
-      "Attempts": 8,
-      "Elapsed": "00:00:01.3176440",
-      "Error": null
-    },
-    {
-      "Tool": "ChargeCard",
-      "CrashPoint": "before-effect",
-      "McpOnce": true,
-      "Effects": 1,
-      "Outcome": "Success",
-      "Attempts": 8,
-      "Elapsed": "00:00:01.3133826",
+      "Elapsed": "00:00:01.4706915",
       "Error": null
     },
     {
@@ -920,47 +961,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 8,
-      "Elapsed": "00:00:01.3374381",
-      "Error": null
-    },
-    {
-      "Tool": "ChargeCard",
-      "CrashPoint": "after-effect",
-      "McpOnce": true,
-      "Effects": 1,
-      "Outcome": "Success",
-      "Attempts": 8,
-      "Elapsed": "00:00:01.3403516",
-      "Error": null
-    },
-    {
-      "Tool": "ChargeCard",
-      "CrashPoint": "after-effect",
-      "McpOnce": true,
-      "Effects": 1,
-      "Outcome": "Success",
-      "Attempts": 8,
-      "Elapsed": "00:00:01.3513712",
-      "Error": null
-    },
-    {
-      "Tool": "ChargeCard",
-      "CrashPoint": "after-effect",
-      "McpOnce": true,
-      "Effects": 1,
-      "Outcome": "Success",
-      "Attempts": 8,
-      "Elapsed": "00:00:01.3360056",
-      "Error": null
-    },
-    {
-      "Tool": "ChargeCard",
-      "CrashPoint": "after-effect",
-      "McpOnce": true,
-      "Effects": 1,
-      "Outcome": "Success",
-      "Attempts": 8,
-      "Elapsed": "00:00:01.3424602",
+      "Elapsed": "00:00:01.4647141",
       "Error": null
     },
     {
@@ -970,7 +971,7 @@
       "Effects": 1,
       "Outcome": "Replayed",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3767755",
+      "Elapsed": "00:00:00.4591447",
       "Error": null
     },
     {
@@ -980,7 +981,7 @@
       "Effects": 1,
       "Outcome": "Replayed",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3782145",
+      "Elapsed": "00:00:00.7257195",
       "Error": null
     },
     {
@@ -990,7 +991,7 @@
       "Effects": 1,
       "Outcome": "Replayed",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3734775",
+      "Elapsed": "00:00:00.4464042",
       "Error": null
     },
     {
@@ -1000,7 +1001,7 @@
       "Effects": 1,
       "Outcome": "Replayed",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3920622",
+      "Elapsed": "00:00:00.4116656",
       "Error": null
     },
     {
@@ -1010,7 +1011,7 @@
       "Effects": 1,
       "Outcome": "Replayed",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3797080",
+      "Elapsed": "00:00:00.3956924",
       "Error": null
     },
     {
@@ -1020,7 +1021,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1921771",
+      "Elapsed": "00:00:00.2071575",
       "Error": null
     },
     {
@@ -1030,7 +1031,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.2182023",
+      "Elapsed": "00:00:00.2062466",
       "Error": null
     },
     {
@@ -1040,7 +1041,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1907700",
+      "Elapsed": "00:00:00.1912015",
       "Error": null
     },
     {
@@ -1050,7 +1051,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1955842",
+      "Elapsed": "00:00:00.1973207",
       "Error": null
     },
     {
@@ -1060,7 +1061,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1913063",
+      "Elapsed": "00:00:00.1897545",
       "Error": null
     },
     {
@@ -1070,7 +1071,7 @@
       "Effects": 0,
       "Outcome": "OutcomeUnknown",
       "Attempts": 8,
-      "Elapsed": "00:00:01.2784015",
+      "Elapsed": "00:00:01.2759265",
       "Error": null
     },
     {
@@ -1080,7 +1081,7 @@
       "Effects": 0,
       "Outcome": "OutcomeUnknown",
       "Attempts": 8,
-      "Elapsed": "00:00:01.2657249",
+      "Elapsed": "00:00:01.2676127",
       "Error": null
     },
     {
@@ -1090,7 +1091,7 @@
       "Effects": 0,
       "Outcome": "OutcomeUnknown",
       "Attempts": 8,
-      "Elapsed": "00:00:01.2705426",
+      "Elapsed": "00:00:01.2934817",
       "Error": null
     },
     {
@@ -1100,7 +1101,7 @@
       "Effects": 0,
       "Outcome": "OutcomeUnknown",
       "Attempts": 8,
-      "Elapsed": "00:00:01.2538060",
+      "Elapsed": "00:00:01.3136613",
       "Error": null
     },
     {
@@ -1110,7 +1111,37 @@
       "Effects": 0,
       "Outcome": "OutcomeUnknown",
       "Attempts": 8,
-      "Elapsed": "00:00:01.2573487",
+      "Elapsed": "00:00:01.2664257",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 7,
+      "Elapsed": "00:00:01.2587173",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 7,
+      "Elapsed": "00:00:01.2541611",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 7,
+      "Elapsed": "00:00:01.3235589",
       "Error": null
     },
     {
@@ -1120,7 +1151,7 @@
       "Effects": 1,
       "Outcome": "OutcomeUnknown",
       "Attempts": 8,
-      "Elapsed": "00:00:01.3234547",
+      "Elapsed": "00:00:01.2944131",
       "Error": null
     },
     {
@@ -1130,37 +1161,7 @@
       "Effects": 1,
       "Outcome": "OutcomeUnknown",
       "Attempts": 8,
-      "Elapsed": "00:00:01.2997854",
-      "Error": null
-    },
-    {
-      "Tool": "SendSms",
-      "CrashPoint": "after-effect",
-      "McpOnce": true,
-      "Effects": 1,
-      "Outcome": "OutcomeUnknown",
-      "Attempts": 8,
-      "Elapsed": "00:00:01.3130985",
-      "Error": null
-    },
-    {
-      "Tool": "SendSms",
-      "CrashPoint": "after-effect",
-      "McpOnce": true,
-      "Effects": 1,
-      "Outcome": "OutcomeUnknown",
-      "Attempts": 8,
-      "Elapsed": "00:00:01.3001782",
-      "Error": null
-    },
-    {
-      "Tool": "SendSms",
-      "CrashPoint": "after-effect",
-      "McpOnce": true,
-      "Effects": 1,
-      "Outcome": "OutcomeUnknown",
-      "Attempts": 8,
-      "Elapsed": "00:00:01.2894785",
+      "Elapsed": "00:00:01.3339336",
       "Error": null
     },
     {
@@ -1170,7 +1171,7 @@
       "Effects": 1,
       "Outcome": "Replayed",
       "Attempts": 2,
-      "Elapsed": "00:00:00.6298168",
+      "Elapsed": "00:00:00.4127127",
       "Error": null
     },
     {
@@ -1180,7 +1181,7 @@
       "Effects": 1,
       "Outcome": "Replayed",
       "Attempts": 2,
-      "Elapsed": "00:00:00.4028872",
+      "Elapsed": "00:00:00.4094654",
       "Error": null
     },
     {
@@ -1190,7 +1191,7 @@
       "Effects": 1,
       "Outcome": "Replayed",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3662710",
+      "Elapsed": "00:00:00.4111853",
       "Error": null
     },
     {
@@ -1200,7 +1201,7 @@
       "Effects": 1,
       "Outcome": "Replayed",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3789195",
+      "Elapsed": "00:00:00.4016990",
       "Error": null
     },
     {
@@ -1210,7 +1211,7 @@
       "Effects": 1,
       "Outcome": "Replayed",
       "Attempts": 2,
-      "Elapsed": "00:00:00.3768966",
+      "Elapsed": "00:00:00.4125789",
       "Error": null
     }
   ],
@@ -1222,17 +1223,17 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2566887",
+      "Elapsed": "00:00:00.2623895",
       "Error": null
     },
     {
       "Tool": "Transfer",
       "CrashPoint": "random:125ms",
       "McpOnce": false,
-      "Effects": 1,
+      "Effects": 2,
       "Outcome": "Success",
-      "Attempts": 1,
-      "Elapsed": "00:00:00.1276160",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2916322",
       "Error": null
     },
     {
@@ -1242,7 +1243,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2746150",
+      "Elapsed": "00:00:00.2815488",
       "Error": null
     },
     {
@@ -1252,7 +1253,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1276168",
+      "Elapsed": "00:00:00.1289646",
       "Error": null
     },
     {
@@ -1262,7 +1263,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1266815",
+      "Elapsed": "00:00:00.1295170",
       "Error": null
     },
     {
@@ -1272,7 +1273,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2564975",
+      "Elapsed": "00:00:00.2653210",
       "Error": null
     },
     {
@@ -1282,7 +1283,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1881768",
+      "Elapsed": "00:00:00.1925320",
       "Error": null
     },
     {
@@ -1292,7 +1293,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2463956",
+      "Elapsed": "00:00:00.2472444",
       "Error": null
     },
     {
@@ -1302,7 +1303,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1668148",
+      "Elapsed": "00:00:00.1714607",
       "Error": null
     },
     {
@@ -1312,7 +1313,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1266914",
+      "Elapsed": "00:00:00.1288727",
       "Error": null
     },
     {
@@ -1322,7 +1323,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2247586",
+      "Elapsed": "00:00:00.2273187",
       "Error": null
     },
     {
@@ -1332,7 +1333,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2621340",
+      "Elapsed": "00:00:00.2631092",
       "Error": null
     },
     {
@@ -1342,7 +1343,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2331530",
+      "Elapsed": "00:00:00.2429467",
       "Error": null
     },
     {
@@ -1352,7 +1353,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2704157",
+      "Elapsed": "00:00:00.2672889",
       "Error": null
     },
     {
@@ -1362,7 +1363,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2223227",
+      "Elapsed": "00:00:00.2282590",
       "Error": null
     },
     {
@@ -1372,7 +1373,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1767479",
+      "Elapsed": "00:00:00.1727961",
       "Error": null
     },
     {
@@ -1382,7 +1383,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1272336",
+      "Elapsed": "00:00:00.1271073",
       "Error": null
     },
     {
@@ -1392,7 +1393,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2678845",
+      "Elapsed": "00:00:00.2717644",
       "Error": null
     },
     {
@@ -1402,7 +1403,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2048904",
+      "Elapsed": "00:00:00.2111345",
       "Error": null
     },
     {
@@ -1412,7 +1413,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2804961",
+      "Elapsed": "00:00:00.2789628",
       "Error": null
     },
     {
@@ -1422,7 +1423,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2783844",
+      "Elapsed": "00:00:00.2757147",
       "Error": null
     },
     {
@@ -1432,7 +1433,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2032656",
+      "Elapsed": "00:00:00.2088773",
       "Error": null
     },
     {
@@ -1442,7 +1443,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2761163",
+      "Elapsed": "00:00:00.2804309",
       "Error": null
     },
     {
@@ -1452,7 +1453,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2470884",
+      "Elapsed": "00:00:00.2431552",
       "Error": null
     },
     {
@@ -1462,7 +1463,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2129053",
+      "Elapsed": "00:00:00.2192577",
       "Error": null
     },
     {
@@ -1472,7 +1473,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2367235",
+      "Elapsed": "00:00:00.2404264",
       "Error": null
     },
     {
@@ -1482,7 +1483,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2611175",
+      "Elapsed": "00:00:00.2551950",
       "Error": null
     },
     {
@@ -1492,7 +1493,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1295622",
+      "Elapsed": "00:00:00.1259140",
       "Error": null
     },
     {
@@ -1502,7 +1503,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1343369",
+      "Elapsed": "00:00:00.1263107",
       "Error": null
     },
     {
@@ -1512,7 +1513,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2420178",
+      "Elapsed": "00:00:00.2355346",
       "Error": null
     },
     {
@@ -1522,7 +1523,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1288978",
+      "Elapsed": "00:00:00.1257585",
       "Error": null
     },
     {
@@ -1532,7 +1533,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2172767",
+      "Elapsed": "00:00:00.2140849",
       "Error": null
     },
     {
@@ -1542,7 +1543,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1982090",
+      "Elapsed": "00:00:00.2059237",
       "Error": null
     },
     {
@@ -1552,7 +1553,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1275944",
+      "Elapsed": "00:00:00.1285147",
       "Error": null
     },
     {
@@ -1562,7 +1563,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2096157",
+      "Elapsed": "00:00:00.2077081",
       "Error": null
     },
     {
@@ -1572,7 +1573,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1747320",
+      "Elapsed": "00:00:00.1761243",
       "Error": null
     },
     {
@@ -1582,7 +1583,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2775749",
+      "Elapsed": "00:00:00.2757218",
       "Error": null
     },
     {
@@ -1592,7 +1593,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2677899",
+      "Elapsed": "00:00:00.2703678",
       "Error": null
     },
     {
@@ -1602,7 +1603,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1272237",
+      "Elapsed": "00:00:00.1264286",
       "Error": null
     },
     {
@@ -1612,7 +1613,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1266090",
+      "Elapsed": "00:00:00.1261709",
       "Error": null
     },
     {
@@ -1622,7 +1623,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1856650",
+      "Elapsed": "00:00:00.1802563",
       "Error": null
     },
     {
@@ -1632,7 +1633,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2683312",
+      "Elapsed": "00:00:00.2656524",
       "Error": null
     },
     {
@@ -1642,7 +1643,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1262416",
+      "Elapsed": "00:00:00.1254664",
       "Error": null
     },
     {
@@ -1652,7 +1653,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1255538",
+      "Elapsed": "00:00:00.1250768",
       "Error": null
     },
     {
@@ -1662,7 +1663,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2622906",
+      "Elapsed": "00:00:00.2603267",
       "Error": null
     },
     {
@@ -1672,7 +1673,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2440894",
+      "Elapsed": "00:00:00.2316530",
       "Error": null
     },
     {
@@ -1682,7 +1683,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2539124",
+      "Elapsed": "00:00:00.2486142",
       "Error": null
     },
     {
@@ -1692,7 +1693,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2171615",
+      "Elapsed": "00:00:00.2179842",
       "Error": null
     },
     {
@@ -1702,7 +1703,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1804374",
+      "Elapsed": "00:00:00.1772154",
       "Error": null
     },
     {
@@ -1712,7 +1713,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2579949",
+      "Elapsed": "00:00:00.2544359",
       "Error": null
     },
     {
@@ -1722,7 +1723,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1829984",
+      "Elapsed": "00:00:00.1586627",
       "Error": null
     },
     {
@@ -1732,7 +1733,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2848740",
+      "Elapsed": "00:00:00.2772671",
       "Error": null
     },
     {
@@ -1742,7 +1743,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1258255",
+      "Elapsed": "00:00:00.1260087",
       "Error": null
     },
     {
@@ -1752,7 +1753,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2681315",
+      "Elapsed": "00:00:00.2624219",
       "Error": null
     },
     {
@@ -1762,7 +1763,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1266020",
+      "Elapsed": "00:00:00.1262006",
       "Error": null
     },
     {
@@ -1772,7 +1773,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2176455",
+      "Elapsed": "00:00:00.2118429",
       "Error": null
     },
     {
@@ -1782,7 +1783,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1672510",
+      "Elapsed": "00:00:00.1665603",
       "Error": null
     },
     {
@@ -1792,7 +1793,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1910262",
+      "Elapsed": "00:00:00.1888390",
       "Error": null
     },
     {
@@ -1802,7 +1803,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2865374",
+      "Elapsed": "00:00:00.2758526",
       "Error": null
     },
     {
@@ -1812,7 +1813,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2583002",
+      "Elapsed": "00:00:00.2609025",
       "Error": null
     },
     {
@@ -1822,7 +1823,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1603987",
+      "Elapsed": "00:00:00.1585085",
       "Error": null
     },
     {
@@ -1832,7 +1833,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2458437",
+      "Elapsed": "00:00:00.2410330",
       "Error": null
     },
     {
@@ -1842,7 +1843,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2717842",
+      "Elapsed": "00:00:00.2698249",
       "Error": null
     },
     {
@@ -1852,7 +1853,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2799247",
+      "Elapsed": "00:00:00.2690255",
       "Error": null
     },
     {
@@ -1862,7 +1863,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1259645",
+      "Elapsed": "00:00:00.1252636",
       "Error": null
     },
     {
@@ -1872,7 +1873,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1732005",
+      "Elapsed": "00:00:00.1656705",
       "Error": null
     },
     {
@@ -1882,7 +1883,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2211338",
+      "Elapsed": "00:00:00.2174266",
       "Error": null
     },
     {
@@ -1892,7 +1893,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2446105",
+      "Elapsed": "00:00:00.2623813",
       "Error": null
     },
     {
@@ -1902,7 +1903,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2161110",
+      "Elapsed": "00:00:00.2136153",
       "Error": null
     },
     {
@@ -1912,7 +1913,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2107604",
+      "Elapsed": "00:00:00.2228590",
       "Error": null
     },
     {
@@ -1922,7 +1923,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2440023",
+      "Elapsed": "00:00:00.3344005",
       "Error": null
     },
     {
@@ -1932,17 +1933,17 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2130416",
+      "Elapsed": "00:00:00.2235463",
       "Error": null
     },
     {
       "Tool": "ChargeCard",
       "CrashPoint": "random:132ms",
       "McpOnce": false,
-      "Effects": 1,
+      "Effects": 2,
       "Outcome": "Success",
-      "Attempts": 1,
-      "Elapsed": "00:00:00.1254156",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3166171",
       "Error": null
     },
     {
@@ -1952,7 +1953,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2371872",
+      "Elapsed": "00:00:00.2436152",
       "Error": null
     },
     {
@@ -1962,7 +1963,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2568045",
+      "Elapsed": "00:00:00.2546677",
       "Error": null
     },
     {
@@ -1972,7 +1973,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1623067",
+      "Elapsed": "00:00:00.1630978",
       "Error": null
     },
     {
@@ -1982,17 +1983,17 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2102190",
+      "Elapsed": "00:00:00.2134370",
       "Error": null
     },
     {
       "Tool": "ChargeCard",
       "CrashPoint": "random:124ms",
       "McpOnce": false,
-      "Effects": 1,
+      "Effects": 2,
       "Outcome": "Success",
-      "Attempts": 1,
-      "Elapsed": "00:00:00.1252103",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2888117",
       "Error": null
     },
     {
@@ -2002,7 +2003,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1262432",
+      "Elapsed": "00:00:00.1265756",
       "Error": null
     },
     {
@@ -2012,7 +2013,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1255448",
+      "Elapsed": "00:00:00.1272074",
       "Error": null
     },
     {
@@ -2022,7 +2023,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1261870",
+      "Elapsed": "00:00:00.1277087",
       "Error": null
     },
     {
@@ -2032,7 +2033,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2024572",
+      "Elapsed": "00:00:00.2024755",
       "Error": null
     },
     {
@@ -2042,7 +2043,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2669796",
+      "Elapsed": "00:00:00.2679672",
       "Error": null
     },
     {
@@ -2052,7 +2053,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2164347",
+      "Elapsed": "00:00:00.2458575",
       "Error": null
     },
     {
@@ -2062,7 +2063,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2343483",
+      "Elapsed": "00:00:00.2321955",
       "Error": null
     },
     {
@@ -2072,7 +2073,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2195183",
+      "Elapsed": "00:00:00.2231095",
       "Error": null
     },
     {
@@ -2082,7 +2083,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2654800",
+      "Elapsed": "00:00:00.2631765",
       "Error": null
     },
     {
@@ -2092,7 +2093,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2674332",
+      "Elapsed": "00:00:00.2652842",
       "Error": null
     },
     {
@@ -2102,7 +2103,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1867255",
+      "Elapsed": "00:00:00.1773302",
       "Error": null
     },
     {
@@ -2112,7 +2113,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1272226",
+      "Elapsed": "00:00:00.1266633",
       "Error": null
     },
     {
@@ -2122,7 +2123,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1721225",
+      "Elapsed": "00:00:00.1612040",
       "Error": null
     },
     {
@@ -2132,7 +2133,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2413363",
+      "Elapsed": "00:00:00.2482700",
       "Error": null
     },
     {
@@ -2142,7 +2143,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1307583",
+      "Elapsed": "00:00:00.1263247",
       "Error": null
     },
     {
@@ -2152,7 +2153,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2177513",
+      "Elapsed": "00:00:00.2166190",
       "Error": null
     },
     {
@@ -2162,17 +2163,17 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1258783",
+      "Elapsed": "00:00:00.1249206",
       "Error": null
     },
     {
       "Tool": "SendSms",
       "CrashPoint": "random:124ms",
       "McpOnce": false,
-      "Effects": 1,
+      "Effects": 2,
       "Outcome": "Success",
-      "Attempts": 1,
-      "Elapsed": "00:00:00.1262698",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2856708",
       "Error": null
     },
     {
@@ -2182,7 +2183,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1258667",
+      "Elapsed": "00:00:00.1261871",
       "Error": null
     },
     {
@@ -2192,7 +2193,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2238172",
+      "Elapsed": "00:00:00.2228853",
       "Error": null
     },
     {
@@ -2202,7 +2203,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1922067",
+      "Elapsed": "00:00:00.1959319",
       "Error": null
     },
     {
@@ -2212,7 +2213,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2508857",
+      "Elapsed": "00:00:00.2540229",
       "Error": null
     },
     {
@@ -2222,7 +2223,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1787743",
+      "Elapsed": "00:00:00.1789500",
       "Error": null
     },
     {
@@ -2232,7 +2233,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1718520",
+      "Elapsed": "00:00:00.1752957",
       "Error": null
     },
     {
@@ -2242,7 +2243,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1605024",
+      "Elapsed": "00:00:00.1608691",
       "Error": null
     },
     {
@@ -2252,7 +2253,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1247391",
+      "Elapsed": "00:00:00.1261763",
       "Error": null
     },
     {
@@ -2262,7 +2263,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1851882",
+      "Elapsed": "00:00:00.1882227",
       "Error": null
     },
     {
@@ -2272,7 +2273,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1287202",
+      "Elapsed": "00:00:00.1261485",
       "Error": null
     },
     {
@@ -2282,7 +2283,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1259747",
+      "Elapsed": "00:00:00.1264152",
       "Error": null
     },
     {
@@ -2292,7 +2293,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2153860",
+      "Elapsed": "00:00:00.2184178",
       "Error": null
     },
     {
@@ -2302,7 +2303,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1743007",
+      "Elapsed": "00:00:00.1760780",
       "Error": null
     },
     {
@@ -2312,7 +2313,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1266184",
+      "Elapsed": "00:00:00.1271748",
       "Error": null
     },
     {
@@ -2322,7 +2323,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1635397",
+      "Elapsed": "00:00:00.1643453",
       "Error": null
     },
     {
@@ -2332,7 +2333,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2273546",
+      "Elapsed": "00:00:00.2289645",
       "Error": null
     },
     {
@@ -2342,7 +2343,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2041297",
+      "Elapsed": "00:00:00.2150652",
       "Error": null
     },
     {
@@ -2352,7 +2353,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1259597",
+      "Elapsed": "00:00:00.1251177",
       "Error": null
     },
     {
@@ -2362,7 +2363,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2740987",
+      "Elapsed": "00:00:00.2839514",
       "Error": null
     },
     {
@@ -2372,7 +2373,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1255009",
+      "Elapsed": "00:00:00.1258531",
       "Error": null
     },
     {
@@ -2382,7 +2383,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1826595",
+      "Elapsed": "00:00:00.1269935",
       "Error": null
     },
     {
@@ -2392,7 +2393,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2146061",
+      "Elapsed": "00:00:00.2184275",
       "Error": null
     },
     {
@@ -2402,7 +2403,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2016028",
+      "Elapsed": "00:00:00.1978755",
       "Error": null
     },
     {
@@ -2412,7 +2413,7 @@
       "Effects": 2,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2384241",
+      "Elapsed": "00:00:00.2469821",
       "Error": null
     },
     {
@@ -2422,7 +2423,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2869723",
+      "Elapsed": "00:00:00.2595653",
       "Error": null
     },
     {
@@ -2432,7 +2433,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1308169",
+      "Elapsed": "00:00:00.1309785",
       "Error": null
     },
     {
@@ -2442,7 +2443,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2286154",
+      "Elapsed": "00:00:00.2331862",
       "Error": null
     },
     {
@@ -2452,7 +2453,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2316471",
+      "Elapsed": "00:00:00.2302901",
       "Error": null
     },
     {
@@ -2462,7 +2463,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2113934",
+      "Elapsed": "00:00:00.2092144",
       "Error": null
     },
     {
@@ -2472,7 +2473,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1301395",
+      "Elapsed": "00:00:00.1334399",
       "Error": null
     },
     {
@@ -2482,7 +2483,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2269689",
+      "Elapsed": "00:00:00.2312063",
       "Error": null
     },
     {
@@ -2492,7 +2493,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2434619",
+      "Elapsed": "00:00:00.2476149",
       "Error": null
     },
     {
@@ -2502,7 +2503,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2679880",
+      "Elapsed": "00:00:00.2767238",
       "Error": null
     },
     {
@@ -2512,7 +2513,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1286075",
+      "Elapsed": "00:00:00.1339259",
       "Error": null
     },
     {
@@ -2522,7 +2523,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2212947",
+      "Elapsed": "00:00:00.1649605",
       "Error": null
     },
     {
@@ -2532,7 +2533,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1298981",
+      "Elapsed": "00:00:00.1283733",
       "Error": null
     },
     {
@@ -2542,7 +2543,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2570360",
+      "Elapsed": "00:00:00.2524480",
       "Error": null
     },
     {
@@ -2552,7 +2553,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2431845",
+      "Elapsed": "00:00:00.2329062",
       "Error": null
     },
     {
@@ -2562,7 +2563,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1312618",
+      "Elapsed": "00:00:00.1290247",
       "Error": null
     },
     {
@@ -2571,8 +2572,8 @@
       "McpOnce": true,
       "Effects": 1,
       "Outcome": "Success",
-      "Attempts": 1,
-      "Elapsed": "00:00:00.1325346",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3645392",
       "Error": null
     },
     {
@@ -2582,7 +2583,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2026651",
+      "Elapsed": "00:00:00.1981299",
       "Error": null
     },
     {
@@ -2591,8 +2592,8 @@
       "McpOnce": true,
       "Effects": 1,
       "Outcome": "Success",
-      "Attempts": 1,
-      "Elapsed": "00:00:00.1332078",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2957107",
       "Error": null
     },
     {
@@ -2602,7 +2603,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1974360",
+      "Elapsed": "00:00:00.2072274",
       "Error": null
     },
     {
@@ -2612,7 +2613,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2857487",
+      "Elapsed": "00:00:00.2864775",
       "Error": null
     },
     {
@@ -2622,7 +2623,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2471294",
+      "Elapsed": "00:00:00.2350613",
       "Error": null
     },
     {
@@ -2632,7 +2633,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2179853",
+      "Elapsed": "00:00:00.2162777",
       "Error": null
     },
     {
@@ -2642,7 +2643,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2548703",
+      "Elapsed": "00:00:00.2568920",
       "Error": null
     },
     {
@@ -2652,7 +2653,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2225948",
+      "Elapsed": "00:00:00.2232108",
       "Error": null
     },
     {
@@ -2662,7 +2663,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1317760",
+      "Elapsed": "00:00:00.1318610",
       "Error": null
     },
     {
@@ -2672,7 +2673,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2835882",
+      "Elapsed": "00:00:00.2865252",
       "Error": null
     },
     {
@@ -2682,7 +2683,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2086277",
+      "Elapsed": "00:00:00.1994941",
       "Error": null
     },
     {
@@ -2692,7 +2693,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1964352",
+      "Elapsed": "00:00:00.1937223",
       "Error": null
     },
     {
@@ -2702,7 +2703,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2781175",
+      "Elapsed": "00:00:00.2914527",
       "Error": null
     },
     {
@@ -2712,7 +2713,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1671144",
+      "Elapsed": "00:00:00.1769975",
       "Error": null
     },
     {
@@ -2722,7 +2723,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1316563",
+      "Elapsed": "00:00:00.1376247",
       "Error": null
     },
     {
@@ -2732,7 +2733,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2903224",
+      "Elapsed": "00:00:00.3339525",
       "Error": null
     },
     {
@@ -2742,7 +2743,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1939940",
+      "Elapsed": "00:00:00.1888197",
       "Error": null
     },
     {
@@ -2752,7 +2753,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1305151",
+      "Elapsed": "00:00:00.1294488",
       "Error": null
     },
     {
@@ -2762,7 +2763,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1641627",
+      "Elapsed": "00:00:00.1636276",
       "Error": null
     },
     {
@@ -2772,7 +2773,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2332339",
+      "Elapsed": "00:00:00.2343294",
       "Error": null
     },
     {
@@ -2782,7 +2783,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1310332",
+      "Elapsed": "00:00:00.1304435",
       "Error": null
     },
     {
@@ -2792,7 +2793,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2851695",
+      "Elapsed": "00:00:00.2795698",
       "Error": null
     },
     {
@@ -2802,7 +2803,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.2682715",
+      "Elapsed": "00:00:00.2664372",
       "Error": null
     },
     {
@@ -2812,7 +2813,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 2,
-      "Elapsed": "00:00:00.1984794",
+      "Elapsed": "00:00:00.1981982",
       "Error": null
     },
     {
@@ -2822,7 +2823,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.7576250",
+      "Elapsed": "00:00:00.7600075",
       "Error": null
     },
     {
@@ -2832,7 +2833,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.7879227",
+      "Elapsed": "00:00:00.9647301",
       "Error": null
     },
     {
@@ -2842,7 +2843,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.8135627",
+      "Elapsed": "00:00:00.8198030",
       "Error": null
     },
     {
@@ -2852,7 +2853,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.7291682",
+      "Elapsed": "00:00:00.7459076",
       "Error": null
     },
     {
@@ -2862,7 +2863,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1331227",
+      "Elapsed": "00:00:00.1308230",
       "Error": null
     },
     {
@@ -2872,7 +2873,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.7038832",
+      "Elapsed": "00:00:00.7088832",
       "Error": null
     },
     {
@@ -2882,7 +2883,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1306670",
+      "Elapsed": "00:00:00.1338681",
       "Error": null
     },
     {
@@ -2892,7 +2893,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1302803",
+      "Elapsed": "00:00:00.1369070",
       "Error": null
     },
     {
@@ -2902,7 +2903,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.7018634",
+      "Elapsed": "00:00:00.7091141",
       "Error": null
     },
     {
@@ -2912,7 +2913,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1346248",
+      "Elapsed": "00:00:00.1324301",
       "Error": null
     },
     {
@@ -2922,7 +2923,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.7904803",
+      "Elapsed": "00:00:00.8399945",
       "Error": null
     },
     {
@@ -2931,8 +2932,8 @@
       "McpOnce": true,
       "Effects": 1,
       "Outcome": "Success",
-      "Attempts": 6,
-      "Elapsed": "00:00:00.7129572",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2093530",
       "Error": null
     },
     {
@@ -2942,7 +2943,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.7118632",
+      "Elapsed": "00:00:00.7649571",
       "Error": null
     },
     {
@@ -2952,7 +2953,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.7769331",
+      "Elapsed": "00:00:00.7921365",
       "Error": null
     },
     {
@@ -2962,7 +2963,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.6993922",
+      "Elapsed": "00:00:00.7055564",
       "Error": null
     },
     {
@@ -2972,7 +2973,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.7265415",
+      "Elapsed": "00:00:00.7322155",
       "Error": null
     },
     {
@@ -2982,7 +2983,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.7270311",
+      "Elapsed": "00:00:00.7315138",
       "Error": null
     },
     {
@@ -2992,7 +2993,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.6990501",
+      "Elapsed": "00:00:00.7008000",
       "Error": null
     },
     {
@@ -3002,7 +3003,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.7630595",
+      "Elapsed": "00:00:00.7751638",
       "Error": null
     },
     {
@@ -3011,8 +3012,8 @@
       "McpOnce": true,
       "Effects": 1,
       "Outcome": "Success",
-      "Attempts": 5,
-      "Elapsed": "00:00:00.6609947",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.8124845",
       "Error": null
     },
     {
@@ -3021,8 +3022,8 @@
       "McpOnce": true,
       "Effects": 1,
       "Outcome": "Success",
-      "Attempts": 5,
-      "Elapsed": "00:00:00.7248705",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1326173",
       "Error": null
     },
     {
@@ -3032,7 +3033,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.7705974",
+      "Elapsed": "00:00:00.7320000",
       "Error": null
     },
     {
@@ -3040,9 +3041,9 @@
       "CrashPoint": "random:138ms",
       "McpOnce": true,
       "Effects": 1,
-      "Outcome": "Replayed",
-      "Attempts": 2,
-      "Elapsed": "00:00:00.2131270",
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1318095",
       "Error": null
     },
     {
@@ -3051,8 +3052,8 @@
       "McpOnce": true,
       "Effects": 1,
       "Outcome": "Success",
-      "Attempts": 6,
-      "Elapsed": "00:00:00.7840353",
+      "Attempts": 5,
+      "Elapsed": "00:00:00.6856928",
       "Error": null
     },
     {
@@ -3062,7 +3063,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1337612",
+      "Elapsed": "00:00:00.1375942",
       "Error": null
     },
     {
@@ -3072,7 +3073,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.7675295",
+      "Elapsed": "00:00:00.8134162",
       "Error": null
     },
     {
@@ -3082,7 +3083,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1315264",
+      "Elapsed": "00:00:00.1384275",
       "Error": null
     },
     {
@@ -3092,7 +3093,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1343214",
+      "Elapsed": "00:00:00.1346950",
       "Error": null
     },
     {
@@ -3101,8 +3102,8 @@
       "McpOnce": true,
       "Effects": 1,
       "Outcome": "Success",
-      "Attempts": 6,
-      "Elapsed": "00:00:00.7717508",
+      "Attempts": 5,
+      "Elapsed": "00:00:00.7036651",
       "Error": null
     },
     {
@@ -3112,7 +3113,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 5,
-      "Elapsed": "00:00:00.6520249",
+      "Elapsed": "00:00:00.6758025",
       "Error": null
     },
     {
@@ -3122,7 +3123,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.7154048",
+      "Elapsed": "00:00:00.7155348",
       "Error": null
     },
     {
@@ -3132,7 +3133,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.8019713",
+      "Elapsed": "00:00:00.7955712",
       "Error": null
     },
     {
@@ -3142,7 +3143,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.7492064",
+      "Elapsed": "00:00:00.7273750",
       "Error": null
     },
     {
@@ -3152,7 +3153,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1309241",
+      "Elapsed": "00:00:00.1314827",
       "Error": null
     },
     {
@@ -3162,7 +3163,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.7551811",
+      "Elapsed": "00:00:00.7531740",
       "Error": null
     },
     {
@@ -3172,7 +3173,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1293747",
+      "Elapsed": "00:00:00.1327084",
       "Error": null
     },
     {
@@ -3182,7 +3183,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.8026050",
+      "Elapsed": "00:00:00.8053745",
       "Error": null
     },
     {
@@ -3192,7 +3193,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.7402695",
+      "Elapsed": "00:00:00.7531734",
       "Error": null
     },
     {
@@ -3202,7 +3203,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 6,
-      "Elapsed": "00:00:00.7824752",
+      "Elapsed": "00:00:00.7921575",
       "Error": null
     },
     {
@@ -3212,7 +3213,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1298885",
+      "Elapsed": "00:00:00.1312080",
       "Error": null
     },
     {
@@ -3222,7 +3223,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1342221",
+      "Elapsed": "00:00:00.1323610",
       "Error": null
     },
     {
@@ -3232,7 +3233,7 @@
       "Effects": 0,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.6432405",
+      "Elapsed": "00:00:00.6335711",
       "Error": null
     },
     {
@@ -3242,7 +3243,7 @@
       "Effects": 0,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.5843146",
+      "Elapsed": "00:00:00.5871728",
       "Error": null
     },
     {
@@ -3252,7 +3253,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1308888",
+      "Elapsed": "00:00:00.1325229",
       "Error": null
     },
     {
@@ -3262,7 +3263,7 @@
       "Effects": 1,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.6407972",
+      "Elapsed": "00:00:00.6576530",
       "Error": null
     },
     {
@@ -3272,7 +3273,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1315908",
+      "Elapsed": "00:00:00.1342634",
       "Error": null
     },
     {
@@ -3282,7 +3283,7 @@
       "Effects": 1,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.6656840",
+      "Elapsed": "00:00:00.6755360",
       "Error": null
     },
     {
@@ -3292,7 +3293,7 @@
       "Effects": 1,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.7008363",
+      "Elapsed": "00:00:00.6873568",
       "Error": null
     },
     {
@@ -3302,7 +3303,7 @@
       "Effects": 1,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.6951841",
+      "Elapsed": "00:00:00.7003975",
       "Error": null
     },
     {
@@ -3312,7 +3313,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1303294",
+      "Elapsed": "00:00:00.1315911",
       "Error": null
     },
     {
@@ -3322,7 +3323,7 @@
       "Effects": 0,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.5928033",
+      "Elapsed": "00:00:00.5961325",
       "Error": null
     },
     {
@@ -3332,7 +3333,7 @@
       "Effects": 1,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.6968592",
+      "Elapsed": "00:00:00.6904842",
       "Error": null
     },
     {
@@ -3342,7 +3343,7 @@
       "Effects": 0,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.6083046",
+      "Elapsed": "00:00:00.6168966",
       "Error": null
     },
     {
@@ -3352,7 +3353,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1313162",
+      "Elapsed": "00:00:00.1308081",
       "Error": null
     },
     {
@@ -3362,7 +3363,7 @@
       "Effects": 1,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.6422119",
+      "Elapsed": "00:00:00.6627432",
       "Error": null
     },
     {
@@ -3372,7 +3373,7 @@
       "Effects": 0,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.6001859",
+      "Elapsed": "00:00:00.6122715",
       "Error": null
     },
     {
@@ -3380,9 +3381,9 @@
       "CrashPoint": "random:130ms",
       "McpOnce": true,
       "Effects": 1,
-      "Outcome": "Success",
-      "Attempts": 1,
-      "Elapsed": "00:00:00.1313908",
+      "Outcome": "Replayed",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1801268",
       "Error": null
     },
     {
@@ -3392,7 +3393,7 @@
       "Effects": 0,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.5823094",
+      "Elapsed": "00:00:00.6016223",
       "Error": null
     },
     {
@@ -3402,7 +3403,7 @@
       "Effects": 0,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.6078822",
+      "Elapsed": "00:00:00.6247544",
       "Error": null
     },
     {
@@ -3412,7 +3413,7 @@
       "Effects": 1,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.6477773",
+      "Elapsed": "00:00:00.6575048",
       "Error": null
     },
     {
@@ -3422,7 +3423,7 @@
       "Effects": 0,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.6213497",
+      "Elapsed": "00:00:00.6417261",
       "Error": null
     },
     {
@@ -3432,7 +3433,7 @@
       "Effects": 0,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.5735731",
+      "Elapsed": "00:00:00.5919942",
       "Error": null
     },
     {
@@ -3442,7 +3443,7 @@
       "Effects": 1,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.6571716",
+      "Elapsed": "00:00:00.6355662",
       "Error": null
     },
     {
@@ -3450,9 +3451,9 @@
       "CrashPoint": "random:129ms",
       "McpOnce": true,
       "Effects": 1,
-      "Outcome": "Replayed",
-      "Attempts": 2,
-      "Elapsed": "00:00:00.1731208",
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6936308",
       "Error": null
     },
     {
@@ -3460,9 +3461,9 @@
       "CrashPoint": "random:129ms",
       "McpOnce": true,
       "Effects": 1,
-      "Outcome": "Replayed",
-      "Attempts": 2,
-      "Elapsed": "00:00:00.1726702",
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7026356",
       "Error": null
     },
     {
@@ -3472,7 +3473,7 @@
       "Effects": 0,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.6490700",
+      "Elapsed": "00:00:00.5759489",
       "Error": null
     },
     {
@@ -3482,17 +3483,17 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1365056",
+      "Elapsed": "00:00:00.1322255",
       "Error": null
     },
     {
       "Tool": "SendSms",
       "CrashPoint": "random:26ms",
       "McpOnce": true,
-      "Effects": 1,
-      "Outcome": "Success",
-      "Attempts": 2,
-      "Elapsed": "00:00:00.2209102",
+      "Effects": 0,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6021949",
       "Error": null
     },
     {
@@ -3502,7 +3503,7 @@
       "Effects": 0,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.6816169",
+      "Elapsed": "00:00:00.6108506",
       "Error": null
     },
     {
@@ -3512,7 +3513,7 @@
       "Effects": 0,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.6180563",
+      "Elapsed": "00:00:00.5952410",
       "Error": null
     },
     {
@@ -3522,7 +3523,7 @@
       "Effects": 1,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.7070679",
+      "Elapsed": "00:00:00.6924120",
       "Error": null
     },
     {
@@ -3532,7 +3533,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1310148",
+      "Elapsed": "00:00:00.1322143",
       "Error": null
     },
     {
@@ -3542,7 +3543,7 @@
       "Effects": 1,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.6632473",
+      "Elapsed": "00:00:00.7055128",
       "Error": null
     },
     {
@@ -3551,8 +3552,8 @@
       "McpOnce": true,
       "Effects": 1,
       "Outcome": "OutcomeUnknown",
-      "Attempts": 5,
-      "Elapsed": "00:00:00.5101140",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7120516",
       "Error": null
     },
     {
@@ -3562,17 +3563,17 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1299067",
+      "Elapsed": "00:00:00.1363416",
       "Error": null
     },
     {
       "Tool": "SendSms",
       "CrashPoint": "random:69ms",
       "McpOnce": true,
-      "Effects": 1,
+      "Effects": 0,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.6278554",
+      "Elapsed": "00:00:00.7221859",
       "Error": null
     },
     {
@@ -3582,7 +3583,7 @@
       "Effects": 0,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.5834416",
+      "Elapsed": "00:00:00.6076524",
       "Error": null
     },
     {
@@ -3592,7 +3593,7 @@
       "Effects": 1,
       "Outcome": "Success",
       "Attempts": 1,
-      "Elapsed": "00:00:00.1306863",
+      "Elapsed": "00:00:00.1462260",
       "Error": null
     },
     {
@@ -3602,7 +3603,7 @@
       "Effects": 0,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.5892008",
+      "Elapsed": "00:00:00.6079107",
       "Error": null
     },
     {
@@ -3612,7 +3613,7 @@
       "Effects": 0,
       "Outcome": "OutcomeUnknown",
       "Attempts": 6,
-      "Elapsed": "00:00:00.6076950",
+      "Elapsed": "00:00:00.6193580",
       "Error": null
     }
   ],
@@ -3621,55 +3622,55 @@
       "McpOnce": false,
       "Tool": "transfer",
       "Calls": 500,
-      "P50": 0.8039,
-      "P95": 1.3322,
-      "P99": 1.9203,
-      "Mean": 0.9005675999999994
-    },
-    {
-      "McpOnce": false,
-      "Tool": "charge_card",
-      "Calls": 500,
-      "P50": 0.6032,
-      "P95": 0.7495,
-      "P99": 1.0157,
-      "Mean": 0.6188656000000001
-    },
-    {
-      "McpOnce": false,
-      "Tool": "send_sms",
-      "Calls": 500,
-      "P50": 0.6149,
-      "P95": 0.9938,
-      "P99": 1.1135,
-      "Mean": 0.6700750000000001
+      "P50": 1.4028,
+      "P95": 2.4656,
+      "P99": 2.8022,
+      "Mean": 1.4805153999999996
     },
     {
       "McpOnce": true,
       "Tool": "transfer",
       "Calls": 500,
-      "P50": 1.9793,
-      "P95": 2.679,
-      "P99": 3.2207,
-      "Mean": 2.061163599999999
+      "P50": 3.2228,
+      "P95": 5.2882,
+      "P99": 6.1339,
+      "Mean": 3.3477549999999985
+    },
+    {
+      "McpOnce": false,
+      "Tool": "charge_card",
+      "Calls": 500,
+      "P50": 1.1672,
+      "P95": 2.3386,
+      "P99": 2.9576,
+      "Mean": 1.3166558000000006
     },
     {
       "McpOnce": true,
       "Tool": "charge_card",
       "Calls": 500,
-      "P50": 2.0002,
-      "P95": 3.2637,
-      "P99": 3.7266,
-      "Mean": 2.158305200000002
+      "P50": 3.2502,
+      "P95": 5.9626,
+      "P99": 7.0939,
+      "Mean": 3.601282600000003
+    },
+    {
+      "McpOnce": false,
+      "Tool": "send_sms",
+      "Calls": 500,
+      "P50": 1.004,
+      "P95": 1.7199,
+      "P99": 2.4761,
+      "Mean": 1.069678800000001
     },
     {
       "McpOnce": true,
       "Tool": "send_sms",
       "Calls": 500,
-      "P50": 3.5279,
-      "P95": 11.524,
-      "P99": 39.5011,
-      "Mean": 5.679520799999999
+      "P50": 2.8167,
+      "P95": 4.8125,
+      "P99": 7.2663,
+      "Mean": 3.0320466
     }
   ]
 }

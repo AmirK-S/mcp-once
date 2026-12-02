@@ -20,22 +20,19 @@ public sealed class McpOnceFilter(CallLedger ledger, McpOnceOptions options)
     /// </summary>
     public const string EffectMetaKey = "io.github.amirk-s.mcponce/effect";
 
-    /// <summary>Marks guarded tools in the <c>tools/list</c> result.</summary>
-    public static McpRequestHandler<ListToolsRequestParams, ListToolsResult> AdvertiseGuardedTools(McpRequestHandler<ListToolsRequestParams, ListToolsResult> next) =>
-        async (context, ct) =>
+    /// <summary>
+    /// Marks guarded tools once, when the server options are built, so <c>tools/list</c> carries the marker
+    /// without mutating shared protocol objects on every request.
+    /// </summary>
+    internal static void AdvertiseGuardedTools(McpServerOptions options)
+    {
+        foreach (var tool in options.ToolCollection ?? [])
         {
-            var result = await next(context, ct);
-            var collection = context.Server.ServerOptions.ToolCollection;
-            foreach (var tool in result.Tools)
-            {
-                McpServerTool? server = null;
-                if (collection?.TryGetPrimitive(tool.Name, out server) != true) continue;
-                if (server!.Metadata.OfType<IdempotentAttribute>().FirstOrDefault() is not { } attr) continue;
-                tool.Meta ??= new JsonObject();
-                tool.Meta[EffectMetaKey] = attr.Effect.ToString();
-            }
-            return result;
-        };
+            if (tool.Metadata.OfType<IdempotentAttribute>().FirstOrDefault() is not { } attr) continue;
+            tool.ProtocolTool.Meta ??= new JsonObject();
+            tool.ProtocolTool.Meta[EffectMetaKey] = attr.Effect.ToString();
+        }
+    }
 
     public McpRequestHandler<CallToolRequestParams, CallToolResult> Wrap(McpRequestHandler<CallToolRequestParams, CallToolResult> next) =>
         async (context, ct) =>

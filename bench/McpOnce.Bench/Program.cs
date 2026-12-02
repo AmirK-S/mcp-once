@@ -42,28 +42,37 @@ for (var i = 0; i < randomKills; i++)
     Console.WriteLine($"kill   {(mode ? "mcponce " : "baseline")} {tool.Name(),-12} {r.CrashPoint,-14} effects={r.Effects} {r.Outcome}");
 }
 
-// 3. Latency overhead on the happy path: one instance, sequential calls, a fresh key per call.
+// 3. Latency overhead on the happy path. Both modes run side by side and calls alternate between them (order
+// swapped every round), so whatever else the machine is doing weighs on both equally. A fresh key per call.
 var latency = new List<Latency>();
-foreach (var mode in new[] { false, true })
+await bed.ResetAsync();
+await using (var plain = await ServerProcess.StartAsync(bed.ServerEnvironment(false, TimeSpan.FromSeconds(30))))
+await using (var guarded = await ServerProcess.StartAsync(bed.ServerEnvironment(true, TimeSpan.FromSeconds(30))))
+await using (var plainCaller = TestBed.Caller([plain]))
+await using (var guardedCaller = TestBed.Caller([guarded]))
 {
-    await bed.ResetAsync();
-    await using var server = await ServerProcess.StartAsync(bed.ServerEnvironment(mode, TimeSpan.FromSeconds(30)));
-    await using var caller = TestBed.Caller([server]);
     foreach (var tool in tools)
     {
-        for (var i = 0; i < 50; i++) await caller.CallAsync(tool.Name(), tool.SampleArguments(), OnceToolCaller.NewKey()); // warm-up
-        var ms = new double[latencyCalls];
-        for (var i = 0; i < latencyCalls; i++)
+        var samples = new Dictionary<bool, double[]> { [false] = new double[latencyCalls], [true] = new double[latencyCalls] };
+        for (var i = -50; i < latencyCalls; i++) // 50 warm-up rounds, not recorded
         {
-            var sw = Stopwatch.StartNew();
-            await caller.CallAsync(tool.Name(), tool.SampleArguments(), OnceToolCaller.NewKey());
-            ms[i] = sw.Elapsed.TotalMilliseconds;
+            foreach (var mode in i % 2 == 0 ? new[] { false, true } : new[] { true, false })
+            {
+                var sw = Stopwatch.StartNew();
+                await (mode ? guardedCaller : plainCaller).CallAsync(tool.Name(), tool.SampleArguments(), OnceToolCaller.NewKey());
+                if (i >= 0) samples[mode][i] = sw.Elapsed.TotalMilliseconds;
+            }
         }
-        Array.Sort(ms);
-        latency.Add(new Latency(mode, tool.Name(), latencyCalls, Pct(ms, 50), Pct(ms, 95), Pct(ms, 99), ms.Average()));
-        Console.WriteLine($"latency {(mode ? "mcponce " : "baseline")} {tool.Name(),-12} p50={Pct(ms, 50):F2} p95={Pct(ms, 95):F2} p99={Pct(ms, 99):F2} ms");
+        foreach (var mode in new[] { false, true })
+        {
+            var ms = samples[mode];
+            Array.Sort(ms);
+            latency.Add(new Latency(mode, tool.Name(), latencyCalls, Pct(ms, 50), Pct(ms, 95), Pct(ms, 99), ms.Average()));
+            Console.WriteLine($"latency {(mode ? "mcponce " : "baseline")} {tool.Name(),-12} p50={Pct(ms, 50):F2} p95={Pct(ms, 95):F2} p99={Pct(ms, 99):F2} ms");
+        }
     }
 }
+var load = LoadAverage();
 
 // ---------------------------------------------------------------- write results
 var env = new
@@ -77,6 +86,7 @@ var env = new
     postgres = bed.PostgresVersion + " (Docker, postgres:17-alpine)",
     mcpSdk = typeof(ModelContextProtocol.Client.McpClient).Assembly.GetName().Version!.ToString(),
     durationMinutes = Math.Round((DateTime.UtcNow - started).TotalMinutes, 1),
+    loadAverageAfterLatency = load,
 };
 Directory.CreateDirectory(Path.Combine(root, "results"));
 var json = JsonSerializer.Serialize(new { env, matrixReps, randomKills, matrix, kills, latency }, new JsonSerializerOptions { WriteIndented = true, Converters = { new System.Text.Json.Serialization.JsonStringEnumConverter() } });
@@ -113,7 +123,7 @@ foreach (var mode in new[] { false, true })
     md.AppendLine($"| `{tool.Name()}` | {(mode ? "McpOnce" : "without")} | {runs.Count(r => r.Effects == 1)} | {runs.Count(r => r.Effects >= 2)} | {runs.Count(r => r.Effects == 0)} | {runs.Count(r => r.Outcome == ClientOutcome.OutcomeUnknown)} |");
 }
 md.AppendLine();
-md.AppendLine($"**Cost on the happy path** ({latencyCalls} sequential calls per tool after 50 warm-up calls, one instance, a fresh key per call, client-side wall time in ms):");
+md.AppendLine($"**Cost on the happy path** ({latencyCalls} calls per tool and mode after 50 warm-up rounds; one instance per mode, calls alternating between them; a fresh key per call; client-side wall time in ms; machine load average {load} at the end, the machine was not idle):");
 md.AppendLine();
 md.AppendLine("| Tool | p50 without | p50 with | p95 without | p95 with | p99 without | p99 with |");
 md.AppendLine("|---|---|---|---|---|---|---|");
@@ -161,6 +171,18 @@ static string Cpu()
         return s.Length > 0 ? s : RuntimeInformation.ProcessArchitecture.ToString();
     }
     catch { return RuntimeInformation.ProcessArchitecture.ToString(); }
+}
+
+static string LoadAverage()
+{
+    try
+    {
+        var p = Process.Start(new ProcessStartInfo("sysctl", "-n vm.loadavg") { RedirectStandardOutput = true })!;
+        var s = p.StandardOutput.ReadToEnd().Trim().Trim('{', '}').Trim();
+        p.WaitForExit();
+        return s.Length > 0 ? s : "unknown";
+    }
+    catch { return "unknown"; }
 }
 
 static string FindRoot()
