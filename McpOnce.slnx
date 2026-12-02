@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/bench/">
+    <Project Path="bench/McpOnce.Bench/McpOnce.Bench.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/McpOnce.SampleServer/McpOnce.SampleServer.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/McpOnce/McpOnce.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/McpOnce.Harness/McpOnce.Harness.csproj" />
+    <Project Path="tests/McpOnce.Tests/McpOnce.Tests.csproj" />
+  </Folder>
+</Solution>
