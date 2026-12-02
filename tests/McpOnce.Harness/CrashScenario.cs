@@ -62,7 +62,17 @@ public static class RandomKill
         var lease = TimeSpan.FromMilliseconds(500);
         await using var a = await ServerProcess.StartAsync(bed.ServerEnvironment(mcpOnce, lease, toolDelayMs: ToolDelayMs));
         await using var b = await ServerProcess.StartAsync(bed.ServerEnvironment(mcpOnce, lease, toolDelayMs: ToolDelayMs));
+
+        // Warm both instances first (JIT, connection pools): on a cold process the first call spends longer
+        // starting up than the tool takes, and the kill would almost always land before the effect.
+        foreach (var instance in new[] { a, b })
+        {
+            await using var warm = TestBed.Caller([instance]);
+            await warm.CallAsync(tool.Name(), tool.SampleArguments(), OnceToolCaller.NewKey());
+        }
+        await bed.ResetAsync();
         await using var caller = TestBed.Caller([a, b], retryUnguarded: !mcpOnce);
+        await caller.CallAsync("no_such_tool_warmup", null, OnceToolCaller.NewKey()).ContinueWith(_ => { }); // connect and list now
 
         // The tool pauses ToolDelayMs before and after its effect; kill anywhere in roughly that window.
         var killAfter = TimeSpan.FromMilliseconds(rng.Next(0, 3 * ToolDelayMs));

@@ -1,0 +1,3675 @@
+{
+  "env": {
+    "date": "2026-12-02",
+    "os": "macOS 27.2.1",
+    "arch": "Arm64",
+    "cpu": "Apple M5",
+    "cores": 10,
+    "dotnet": ".NET 10.0.15",
+    "postgres": "17.12 (Docker, postgres:17-alpine)",
+    "mcpSdk": "2.4.0.0",
+    "durationMinutes": 12.5
+  },
+  "matrixReps": 5,
+  "randomKills": 40,
+  "matrix": [
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "none",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.8601400",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "none",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:04.4871568",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "none",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.2393704",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "none",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.2345923",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "none",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.2305985",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "before-effect",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.4126146",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "before-effect",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3049640",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "before-effect",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2942090",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "before-effect",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2922164",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "before-effect",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2950925",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "after-effect",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3258339",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "after-effect",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3185664",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "after-effect",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3184310",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "after-effect",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3135124",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "after-effect",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3368502",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "after-commit",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3235581",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "after-commit",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3259340",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "after-commit",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.5839181",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "after-commit",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.4080007",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "after-commit",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3175610",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "none",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1868325",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "none",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1534617",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "none",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1468475",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "none",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1697688",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "none",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1746532",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "before-effect",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2847595",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "before-effect",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2898490",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "before-effect",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3682888",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "before-effect",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.4159305",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "before-effect",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.4421010",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-effect",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.5689322",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-effect",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3260508",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-effect",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3434307",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-effect",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3295673",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-effect",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3233227",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-commit",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3300323",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-commit",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3283444",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-commit",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3198897",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-commit",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3180573",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-commit",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3204187",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "none",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1696951",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "none",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1457913",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "none",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1410026",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "none",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1449837",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "none",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1426807",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "before-effect",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2867844",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "before-effect",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2929557",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "before-effect",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3963870",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "before-effect",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2769038",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "before-effect",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2842303",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-effect",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3115926",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-effect",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3133794",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-effect",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.5781478",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-effect",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.5505024",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-effect",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.4329641",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-commit",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.5821458",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-commit",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.5278031",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-commit",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.4293172",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-commit",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3711156",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-commit",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3823698",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "none",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1623028",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "none",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1627309",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "none",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1639626",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "none",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1668128",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "none",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1698635",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "before-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3488546",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "before-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3361067",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "before-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3417682",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "before-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3356962",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "before-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3397952",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "after-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3380940",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "after-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3486030",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "after-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3443995",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "after-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.4689157",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "after-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.4619599",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "after-commit",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Replayed",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3511602",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "after-commit",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Replayed",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3516240",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "after-commit",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Replayed",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3483641",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "after-commit",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Replayed",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3467410",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "after-commit",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Replayed",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3764536",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "none",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1967546",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "none",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.2210597",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "none",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1917292",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "none",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1910760",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "none",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1923407",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "before-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.5516791",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "before-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 7,
+      "Elapsed": "00:00:01.2938783",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "before-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.3166445",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "before-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.3176440",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "before-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.3133826",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.3374381",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.3403516",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.3513712",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.3360056",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.3424602",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-commit",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Replayed",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3767755",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-commit",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Replayed",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3782145",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-commit",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Replayed",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3734775",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-commit",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Replayed",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3920622",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "after-commit",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Replayed",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3797080",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "none",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1921771",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "none",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.2182023",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "none",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1907700",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "none",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1955842",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "none",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1913063",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "before-effect",
+      "McpOnce": true,
+      "Effects": 0,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.2784015",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "before-effect",
+      "McpOnce": true,
+      "Effects": 0,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.2657249",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "before-effect",
+      "McpOnce": true,
+      "Effects": 0,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.2705426",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "before-effect",
+      "McpOnce": true,
+      "Effects": 0,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.2538060",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "before-effect",
+      "McpOnce": true,
+      "Effects": 0,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.2573487",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.3234547",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.2997854",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.3130985",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.3001782",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-effect",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 8,
+      "Elapsed": "00:00:01.2894785",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-commit",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Replayed",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.6298168",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-commit",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Replayed",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.4028872",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-commit",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Replayed",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3662710",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-commit",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Replayed",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3789195",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "after-commit",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Replayed",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.3768966",
+      "Error": null
+    }
+  ],
+  "kills": [
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:98ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2566887",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:125ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1276160",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:114ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2746150",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:160ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1276168",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:176ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1266815",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:98ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2564975",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:29ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1881768",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:84ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2463956",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:6ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1668148",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:135ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1266914",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:60ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2247586",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:98ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2621340",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:72ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2331530",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:102ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2704157",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:62ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2223227",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:11ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1767479",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:161ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1272336",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:108ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2678845",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:43ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2048904",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:117ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2804961",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:113ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2783844",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:42ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2032656",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:116ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2761163",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:83ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2470884",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:46ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2129053",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:76ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2367235",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:96ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2611175",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:129ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1295622",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:153ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1343369",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:77ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2420178",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:177ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1288978",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:51ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2172767",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:37ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1982090",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:172ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1275944",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:48ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2096157",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:12ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1747320",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:116ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2775749",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:106ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2677899",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:155ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1272237",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:149ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1266090",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:23ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1856650",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:109ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2683312",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:171ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1262416",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:171ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1255538",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:99ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2622906",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:77ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2440894",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:93ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2539124",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:57ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2171615",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:22ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1804374",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:98ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2579949",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:4ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1829984",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:119ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2848740",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:128ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1258255",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:108ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2681315",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:151ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1266020",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:56ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2176455",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:9ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1672510",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:31ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1910262",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:113ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2865374",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:99ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2583002",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:1ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1603987",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:79ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2458437",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:110ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2717842",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:108ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2799247",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:137ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1259645",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:9ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1732005",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:60ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2211338",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:80ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2446105",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:54ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2161110",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:49ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2107604",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:74ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2440023",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:54ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2130416",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:132ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1254156",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:74ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2371872",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:93ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2568045",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:3ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1623067",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:50ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2102190",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:124ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1252103",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:163ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1262432",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:148ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1255448",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:163ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1261870",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:39ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2024572",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:107ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2669796",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:55ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2164347",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:72ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2343483",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:58ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2195183",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:103ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2654800",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:108ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2674332",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:20ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1867255",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:172ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1272226",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:3ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1721225",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:84ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2413363",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:173ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1307583",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:55ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2177513",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:147ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1258783",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:124ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1262698",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:179ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1258667",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:62ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2238172",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:33ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1922067",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:89ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2508857",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:17ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1787743",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:13ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1718520",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:2ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1605024",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:152ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1247391",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:23ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1851882",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:130ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1287202",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:166ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1259747",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:53ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2153860",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:15ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1743007",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:148ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1266184",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:5ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1635397",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:64ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2273546",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:47ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2041297",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:145ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1259597",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:116ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2740987",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:142ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1255009",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:152ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1826595",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:55ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2146061",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:35ms",
+      "McpOnce": false,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2016028",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:79ms",
+      "McpOnce": false,
+      "Effects": 2,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2384241",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:86ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2869723",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:131ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1308169",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:60ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2286154",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:62ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2316471",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:46ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2113934",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:169ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1301395",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:61ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2269689",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:77ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2434619",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:107ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2679880",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:149ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1286075",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:4ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2212947",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:167ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1298981",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:91ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2570360",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:74ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2431845",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:131ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1312618",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:149ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1325346",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:37ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2026651",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:134ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1332078",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:31ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1974360",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:122ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2857487",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:71ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2471294",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:49ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2179853",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:93ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2548703",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:52ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2225948",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:166ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1317760",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:118ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2835882",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:37ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2086277",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:27ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1964352",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:118ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2781175",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:5ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1671144",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:151ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1316563",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:124ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2903224",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:27ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1939940",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:133ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1305151",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:2ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1641627",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:66ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2332339",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:133ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1310332",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:120ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2851695",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:106ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2682715",
+      "Error": null
+    },
+    {
+      "Tool": "Transfer",
+      "CrashPoint": "random:34ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1984794",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:69ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7576250",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:89ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7879227",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:126ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.8135627",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:46ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7291682",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:143ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1331227",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:17ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7038832",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:152ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1306670",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:153ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1302803",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:14ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7018634",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:146ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1346248",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:104ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7904803",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:17ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7129572",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:23ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7118632",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:93ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7769331",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:8ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6993922",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:37ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7265415",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:37ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7270311",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:7ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6990501",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:75ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7630595",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:107ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 5,
+      "Elapsed": "00:00:00.6609947",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:132ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 5,
+      "Elapsed": "00:00:00.7248705",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:33ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7705974",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:138ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Replayed",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2131270",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:101ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7840353",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:177ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1337612",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:60ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7675295",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:140ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1315264",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:138ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1343214",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:71ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7717508",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:64ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 5,
+      "Elapsed": "00:00:00.6520249",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:16ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7154048",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:96ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.8019713",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:28ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7492064",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:177ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1309241",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:52ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7551811",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:162ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1293747",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:102ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.8026050",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:47ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7402695",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:88ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7824752",
+      "Error": null
+    },
+    {
+      "Tool": "ChargeCard",
+      "CrashPoint": "random:149ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1298885",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:145ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1342221",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:63ms",
+      "McpOnce": true,
+      "Effects": 0,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6432405",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:13ms",
+      "McpOnce": true,
+      "Effects": 0,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.5843146",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:151ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1308888",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:80ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6407972",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:133ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1315908",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:100ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6656840",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:113ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7008363",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:125ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6951841",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:145ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1303294",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:28ms",
+      "McpOnce": true,
+      "Effects": 0,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.5928033",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:125ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6968592",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:45ms",
+      "McpOnce": true,
+      "Effects": 0,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6083046",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:179ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1313162",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:81ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6422119",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:36ms",
+      "McpOnce": true,
+      "Effects": 0,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6001859",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:130ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1313908",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:25ms",
+      "McpOnce": true,
+      "Effects": 0,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.5823094",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:48ms",
+      "McpOnce": true,
+      "Effects": 0,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6078822",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:82ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6477773",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:56ms",
+      "McpOnce": true,
+      "Effects": 0,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6213497",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:14ms",
+      "McpOnce": true,
+      "Effects": 0,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.5735731",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:81ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6571716",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:129ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Replayed",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1731208",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:129ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Replayed",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.1726702",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:8ms",
+      "McpOnce": true,
+      "Effects": 0,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6490700",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:169ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1365056",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:26ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 2,
+      "Elapsed": "00:00:00.2209102",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:40ms",
+      "McpOnce": true,
+      "Effects": 0,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6816169",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:25ms",
+      "McpOnce": true,
+      "Effects": 0,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6180563",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:114ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.7070679",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:170ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1310148",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:99ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6632473",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:106ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 5,
+      "Elapsed": "00:00:00.5101140",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:141ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1299067",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:69ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6278554",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:19ms",
+      "McpOnce": true,
+      "Effects": 0,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.5834416",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:166ms",
+      "McpOnce": true,
+      "Effects": 1,
+      "Outcome": "Success",
+      "Attempts": 1,
+      "Elapsed": "00:00:00.1306863",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:20ms",
+      "McpOnce": true,
+      "Effects": 0,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.5892008",
+      "Error": null
+    },
+    {
+      "Tool": "SendSms",
+      "CrashPoint": "random:44ms",
+      "McpOnce": true,
+      "Effects": 0,
+      "Outcome": "OutcomeUnknown",
+      "Attempts": 6,
+      "Elapsed": "00:00:00.6076950",
+      "Error": null
+    }
+  ],
+  "latency": [
+    {
+      "McpOnce": false,
+      "Tool": "transfer",
+      "Calls": 500,
+      "P50": 0.8039,
+      "P95": 1.3322,
+      "P99": 1.9203,
+      "Mean": 0.9005675999999994
+    },
+    {
+      "McpOnce": false,
+      "Tool": "charge_card",
+      "Calls": 500,
+      "P50": 0.6032,
+      "P95": 0.7495,
+      "P99": 1.0157,
+      "Mean": 0.6188656000000001
+    },
+    {
+      "McpOnce": false,
+      "Tool": "send_sms",
+      "Calls": 500,
+      "P50": 0.6149,
+      "P95": 0.9938,
+      "P99": 1.1135,
+      "Mean": 0.6700750000000001
+    },
+    {
+      "McpOnce": true,
+      "Tool": "transfer",
+      "Calls": 500,
+      "P50": 1.9793,
+      "P95": 2.679,
+      "P99": 3.2207,
+      "Mean": 2.061163599999999
+    },
+    {
+      "McpOnce": true,
+      "Tool": "charge_card",
+      "Calls": 500,
+      "P50": 2.0002,
+      "P95": 3.2637,
+      "P99": 3.7266,
+      "Mean": 2.158305200000002
+    },
+    {
+      "McpOnce": true,
+      "Tool": "send_sms",
+      "Calls": 500,
+      "P50": 3.5279,
+      "P95": 11.524,
+      "P99": 39.5011,
+      "Mean": 5.679520799999999
+    }
+  ]
+}

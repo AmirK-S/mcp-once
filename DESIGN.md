@@ -68,8 +68,9 @@ a database write anyway, and a reason not to put slow external calls in a transa
 An external call cannot be inside the transaction, so its claim is a row committed on its own, with a lease
 and a fencing token (`fence`, starting at 1).
 
-- While the tool runs, the owner renews its lease every third of the lease. A slow tool is therefore never
-  taken over while its process is alive (test: `Slow_call_is_not_taken_over_while_its_owner_is_alive`).
+- While the tool runs, the owner renews its lease every third of the lease, and keeps trying after a
+  transient database error. A slow tool is therefore not taken over while its process is alive and can reach
+  the database (test: `Slow_call_is_not_taken_over_while_its_owner_is_alive`).
 - A keyed claim whose lease lapsed (owner dead, paused, or cut off from the database) is taken over with
   `fence + 1`. The new owner re-sends the effect with the same derived key; the provider keeps one effect.
 - The result is stored only `WHERE fence = mine`. A stalled owner that wakes up cannot overwrite the result
@@ -85,10 +86,25 @@ but no call ever completed. Renewal is the fix; fencing remains for the owner th
 
 ## Exceptions
 
+The SDK turns a tool's exception into an error result for the client, but only after the exception has
+crossed the call-tool filters, so McpOnce sees it and acts by class (tests: `ToolFailureTests`):
+
 - Transactional: any exception rolls back, nothing is recorded, a retry runs again.
 - Keyed external: the claim is released; a retry re-sends with the same derived key.
 - Unkeyed external: the call becomes `unknown`, unless the tool throws `EffectNotPerformedException` to say it
-  knows the effect did not happen, which releases the claim.
+  knows the effect did not happen (the sample does so on a 4xx), which releases the claim.
+
+A released row is kept, in state `released`, not deleted. Deleting it would let the next claim start again
+at fence 1, and an old owner still holding fence 1 could then renew and complete over the new owner. A
+reviewer found this; the mutation script now checks it.
+
+## The client
+
+`OnceToolCaller` lists the server's tools on connect. McpOnce marks each guarded tool in `tools/list` with
+`_meta["io.github.amirk-s.mcponce/effect"]`. The client retries with the same key only those tools, and only on
+transport failures and "in progress"; for any other tool, a failure after the call was sent is returned as is,
+because a retry could repeat the effect. Failures before the call is sent (connection refused) are always
+retried. Connection and reset are serialized, so one caller can serve concurrent tool invocations.
 
 ## Safety details
 
@@ -97,7 +113,10 @@ but no call ever completed. Renewal is the fix; fencing remains for the owner th
   `-32042`, as Stripe does, rather than silently returning the first call's result.
 - **Per-caller keys.** The ledger key is (caller, key), where the caller is the authenticated principal
   (`NameIdentifier` or `sub`). Another tenant who guesses or replays a key gets their own call, not the
-  stored result of someone else's.
+  stored result of someone else's. Unauthenticated callers, and principals with neither claim, all share the
+  `anonymous` scope: put authentication in front of the server, or keys only separate calls, not tenants.
+- **Fingerprint.** Numbers are compared as exact decimals (`1`, `1.0`, `1e0` match; two 20-digit integers
+  that differ in the last digit do not).
 - **Error codes** are in the JSON-RPC server range: `-32041` in progress (retryable), `-32042` key reused,
   `-32043` outcome unknown. `OnceToolCaller` retries only the first, and the transport failures.
 

@@ -19,8 +19,10 @@ Why the protocol cannot do it alone, and every design decision: [DESIGN.md](DESI
 | G3 | A tool calling an API that cannot deduplicate (SMS) runs **at most once**, and says so | claimed as `executing` before the effect; if the owner dies, retries get `-32043 outcome unknown`, never a second run | `send_sms` rows, `Unkeyed_call_whose_executor_vanished...` |
 | G4 | Concurrent duplicates over several instances make one effect and one answer | non-blocking claim; duplicates get `-32041 in progress` and later the stored result | [ConcurrencyTests](tests/McpOnce.Tests/ConcurrencyTests.cs) `Sixteen_concurrent_duplicates...` |
 | G5 | A slow tool is not taken over while its owner lives; a stalled owner is fenced out | lease renewed while running; takeover bumps a fencing token; results are stored only by the current fence | `Slow_call_is_not_taken_over...`, `Stalled_owner_is_taken_over_and_fenced_out...` |
-| G6 | A key reused with other arguments is refused, and keys are per caller | canonical fingerprint of tool and arguments; ledger key is (principal, key) | `Key_reused...`, [FingerprintTests](tests/McpOnce.Tests/FingerprintTests.cs), [ScopeTests](tests/McpOnce.Tests/ScopeTests.cs) |
-| G7 | Without McpOnce, the same scenarios **do** duplicate | the baseline is tested too, so the problem stays proven | `Without_McpOnce_retries_duplicate_effects` |
+| G6 | A key reused with other arguments is refused, and keys are per authenticated caller | canonical fingerprint of tool and arguments; ledger key is (principal, key); unauthenticated callers share one scope | `Key_reused...`, [FingerprintTests](tests/McpOnce.Tests/FingerprintTests.cs), [ScopeTests](tests/McpOnce.Tests/ScopeTests.cs) |
+| G7 | A tool that throws is handled by class: re-run if safe, "outcome unknown" if not | released (fence kept) or marked unknown; `EffectNotPerformedException` for known refusals | [ToolFailureTests](tests/McpOnce.Tests/ToolFailureTests.cs) |
+| G8 | The client retries only what the server guards | guarded tools carry `_meta[".../effect"]` in `tools/list`; other tools are never re-sent once sent | `Client_does_not_retry_a_tool_the_server_does_not_guard` |
+| G9 | Without McpOnce, the same scenarios **do** duplicate | the baseline is tested too, so the problem stays proven | `Without_McpOnce_retries_duplicate_effects` |
 
 Every test runs real processes: the sample server is killed with `SIGKILL` at a chosen point or at a random
 moment, a second stateless instance serves the retry, Postgres runs in a container, and fake providers in the
@@ -76,7 +78,7 @@ Needs the .NET 10 SDK and Docker.
 
 ```bash
 dotnet build
-dotnet test                                                  # 52 tests, about 90 seconds
+dotnet test                                                  # 63 tests, about 2 minutes
 python3 tools/mutations.py                                   # each guarantee broken on purpose
 dotnet run -c Release --project bench/McpOnce.Bench          # the numbers below, rewritten in place
 ```
@@ -84,7 +86,50 @@ dotnet run -c Release --project bench/McpOnce.Bench          # the numbers below
 ## Measured
 
 <!-- bench:start -->
+Measured 2026-12-02 on Apple M5, 10 cores, macOS 27.2.1; .NET 10.0.15; MCP C# SDK 2.4.0.0; Postgres 17.12 (Docker, postgres:17-alpine). Run: 12,5 min. Raw data: `results/bench-2026-12-02.json`.
+
+**Crash at a chosen point** (SIGKILL of instance A, client keeps its key and fails over to instance B; 5 runs per cell; cell = real effects per logical call, then what the client got):
+
+| Tool (effect class) | Crash point | Without McpOnce | With McpOnce |
+|---|---|---|---|
+| `transfer` (transactional) | none | 1 effect, success | 1 effect, success |
+| `transfer` (transactional) | before-effect | 1 effect, success | 1 effect, success |
+| `transfer` (transactional) | after-effect | 2 effects, success | 1 effect, success |
+| `transfer` (transactional) | after-commit | 2 effects, success | 1 effect, stored result replayed |
+| `charge_card` (keyed external) | none | 1 effect, success | 1 effect, success |
+| `charge_card` (keyed external) | before-effect | 1 effect, success | 1 effect, success |
+| `charge_card` (keyed external) | after-effect | 2 effects, success | 1 effect, success |
+| `charge_card` (keyed external) | after-commit | 2 effects, success | 1 effect, stored result replayed |
+| `send_sms` (unkeyed external) | none | 1 effect, success | 1 effect, success |
+| `send_sms` (unkeyed external) | before-effect | 1 effect, success | 0 effects, "outcome unknown" |
+| `send_sms` (unkeyed external) | after-effect | 2 effects, success | 1 effect, "outcome unknown" |
+| `send_sms` (unkeyed external) | after-commit | 2 effects, success | 1 effect, stored result replayed |
+
+**kill -9 at a random moment** (40 calls per tool and mode, kill delay uniform in 0 to 180 ms, tool pauses 60 ms before and after its effect):
+
+| Tool | Mode | Exactly one effect | Duplicated (2+) | No effect | Client told "outcome unknown" |
+|---|---|---|---|---|---|
+| `transfer` | without | 22 | 18 | 0 | 0 |
+| `transfer` | McpOnce | 40 | 0 | 0 | 0 |
+| `charge_card` | without | 24 | 16 | 0 | 0 |
+| `charge_card` | McpOnce | 40 | 0 | 0 | 0 |
+| `send_sms` | without | 30 | 10 | 0 | 0 |
+| `send_sms` | McpOnce | 25 | 0 | 15 | 27 |
+
+**Cost on the happy path** (500 sequential calls per tool after 50 warm-up calls, one instance, a fresh key per call, client-side wall time in ms):
+
+| Tool | p50 without | p50 with | p95 without | p95 with | p99 without | p99 with |
+|---|---|---|---|---|---|---|
+| `transfer` | 0.80 | 1.98 | 1.33 | 2.68 | 1.92 | 3.22 |
+| `charge_card` | 0.60 | 2.00 | 0.75 | 3.26 | 1.02 | 3.73 |
+| `send_sms` | 0.61 | 3.53 | 0.99 | 11.52 | 1.11 | 39.50 |
 <!-- bench:end -->
+
+How to read it: the crash table is deterministic, one row per guarantee. The random-kill table is the same
+failure without choosing the moment; the baseline's duplicates are the calls killed between the effect and the
+response. For `send_sms`, "outcome unknown" covers both kills before and after the effect: that is the price of
+an API that cannot deduplicate, and the client is told rather than guessing. The happy-path cost is the ledger's
+Postgres round trips (Postgres runs in Docker on the same machine); the `send_sms` tail was not investigated.
 
 ## Not covered, said plainly
 
@@ -93,8 +138,8 @@ dotnet run -c Release --project bench/McpOnce.Bench          # the numbers below
 - **Unkeyed APIs** stay at most once: an "outcome unknown" needs reconciliation (`CallLedger.ResolveAsync`).
 - **Postgres only.** SQL Server would need an `sp_getapplock` version of the transactional claim.
 - **No retention job** for ledger rows yet.
-- **Not tested end to end:** tool exceptions in the external classes (release or unknown), `RequireKey`, and
-  a real authenticated principal through the HTTP pipeline (the scope function is unit-tested).
+- **Not tested end to end:** `RequireKey`, a real authenticated principal through the HTTP pipeline (the scope
+  function is unit-tested), and lease renewal through a transient database outage.
 - **Not published on NuGet.** The `_meta` key is vendor-prefixed (`io.github.amirk-s.mcponce/idempotency-key`)
   until MCP standardizes one.
 
