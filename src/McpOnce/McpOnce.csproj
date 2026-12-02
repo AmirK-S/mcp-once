@@ -17,4 +17,8 @@
     <PackageReference Include="Npgsql" Version="11.0.0" />
   </ItemGroup>
 
+  <ItemGroup>
+    <InternalsVisibleTo Include="McpOnce.Tests" />
+  </ItemGroup>
+
 </Project>

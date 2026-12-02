@@ -21,7 +21,7 @@ public enum ClaimKind
 }
 
 /// <summary>Outcome of a claim. For transactional calls it owns the open connection and transaction.</summary>
-public sealed class Claim : IAsyncDisposable
+public sealed class CallClaim : IAsyncDisposable
 {
     public ClaimKind Kind { get; }
     public long Fence { get; }
@@ -29,7 +29,7 @@ public sealed class Claim : IAsyncDisposable
     public NpgsqlConnection? Connection { get; }
     public NpgsqlTransaction? Transaction { get; }
 
-    internal Claim(ClaimKind kind, long fence = 0, string? resultJson = null, NpgsqlConnection? connection = null, NpgsqlTransaction? transaction = null)
+    internal CallClaim(ClaimKind kind, long fence = 0, string? resultJson = null, NpgsqlConnection? connection = null, NpgsqlTransaction? transaction = null)
     {
         Kind = kind;
         Fence = fence;
@@ -85,7 +85,7 @@ public sealed class CallLedger(NpgsqlDataSource dataSource, string table = "mcpo
     /// process dies the connection drops, Postgres rolls back the effect and the claim together, and the lock
     /// is free for the retry. No lease, no fence: the database session is the lease.
     /// </summary>
-    public async Task<Claim> BeginTransactionalAsync(CallId id, string fingerprint, CancellationToken ct = default)
+    public async Task<CallClaim> BeginTransactionalAsync(CallId id, string fingerprint, CancellationToken ct = default)
     {
         var conn = await dataSource.OpenConnectionAsync(ct);
         NpgsqlTransaction? tx = null;
@@ -99,7 +99,7 @@ public sealed class CallLedger(NpgsqlDataSource dataSource, string table = "mcpo
                 if (!(bool)(await lockCmd.ExecuteScalarAsync(ct))!)
                 {
                     await DisposeAsync(conn, tx);
-                    return new Claim(ClaimKind.InProgress);
+                    return new CallClaim(ClaimKind.InProgress);
                 }
             }
 
@@ -115,7 +115,7 @@ public sealed class CallLedger(NpgsqlDataSource dataSource, string table = "mcpo
                 insert.Parameters.AddWithValue(fingerprint);
                 insert.Parameters.AddWithValue((short)EffectClass.Transactional);
                 if (await insert.ExecuteScalarAsync(ct) is long)
-                    return new Claim(ClaimKind.Acquired, 1, connection: conn, transaction: tx);
+                    return new CallClaim(ClaimKind.Acquired, 1, connection: conn, transaction: tx);
             }
 
             var existing = await ReadAsync(conn, tx, id, forUpdate: false, ct);
@@ -130,7 +130,7 @@ public sealed class CallLedger(NpgsqlDataSource dataSource, string table = "mcpo
     }
 
     /// <summary>Stores the result in the claim's transaction and commits the effect and the result together.</summary>
-    public async Task CompleteTransactionalAsync(Claim claim, CallId id, string resultJson, CancellationToken ct = default)
+    public async Task CompleteTransactionalAsync(CallClaim claim, CallId id, string resultJson, CancellationToken ct = default)
     {
         await using (var cmd = new NpgsqlCommand($"""
             UPDATE {_t} SET state = 'completed', result = $3, completed_at = clock_timestamp()
@@ -152,7 +152,7 @@ public sealed class CallLedger(NpgsqlDataSource dataSource, string table = "mcpo
     /// whose lease expired is taken over with fence + 1, so the slow owner can no longer complete. An unkeyed
     /// claim is recorded as already executing: if its lease expires, the outcome is unknown, never re-run.
     /// </summary>
-    public async Task<Claim> ClaimAsync(CallId id, string fingerprint, EffectClass effect, TimeSpan lease, CancellationToken ct = default)
+    public async Task<CallClaim> ClaimAsync(CallId id, string fingerprint, EffectClass effect, TimeSpan lease, CancellationToken ct = default)
     {
         if (effect == EffectClass.Transactional)
             throw new ArgumentException("Transactional calls use BeginTransactionalAsync.", nameof(effect));
@@ -176,7 +176,7 @@ public sealed class CallLedger(NpgsqlDataSource dataSource, string table = "mcpo
             if (await insert.ExecuteScalarAsync(ct) is long)
             {
                 await tx.CommitAsync(ct);
-                return new Claim(ClaimKind.Acquired, 1);
+                return new CallClaim(ClaimKind.Acquired, 1);
             }
         }
 
@@ -192,7 +192,7 @@ public sealed class CallLedger(NpgsqlDataSource dataSource, string table = "mcpo
             // The unkeyed executor is gone and we cannot tell whether the effect happened.
             await SetStateAsync(conn, tx, id, "unknown", ct);
             await tx.CommitAsync(ct);
-            return new Claim(ClaimKind.Unknown, row.Fence);
+            return new CallClaim(ClaimKind.Unknown, row.Fence);
         }
 
         await using (var takeover = new NpgsqlCommand($"""
@@ -206,7 +206,7 @@ public sealed class CallLedger(NpgsqlDataSource dataSource, string table = "mcpo
             takeover.Parameters.AddWithValue(lease);
             var fence = (long)(await takeover.ExecuteScalarAsync(ct))!;
             await tx.CommitAsync(ct);
-            return new Claim(ClaimKind.Acquired, fence);
+            return new CallClaim(ClaimKind.Acquired, fence);
         }
     }
 
@@ -295,11 +295,11 @@ public sealed class CallLedger(NpgsqlDataSource dataSource, string table = "mcpo
 
     sealed record Row(string Fingerprint, string State, long Fence, bool LeaseAlive, string? Result);
 
-    static Claim Classify(Row row, string fingerprint) =>
-        row.Fingerprint != fingerprint ? new Claim(ClaimKind.KeyReused)
-        : row.State == "completed" ? new Claim(ClaimKind.Completed, row.Fence, row.Result)
-        : row.State == "unknown" ? new Claim(ClaimKind.Unknown, row.Fence)
-        : new Claim(ClaimKind.InProgress, row.Fence);
+    static CallClaim Classify(Row row, string fingerprint) =>
+        row.Fingerprint != fingerprint ? new CallClaim(ClaimKind.KeyReused)
+        : row.State == "completed" ? new CallClaim(ClaimKind.Completed, row.Fence, row.Result)
+        : row.State == "unknown" ? new CallClaim(ClaimKind.Unknown, row.Fence)
+        : new CallClaim(ClaimKind.InProgress, row.Fence);
 
     async Task<Row?> ReadAsync(NpgsqlConnection conn, NpgsqlTransaction tx, CallId id, bool forUpdate, CancellationToken ct)
     {

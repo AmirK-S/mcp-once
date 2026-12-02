@@ -99,7 +99,7 @@ public sealed class McpOnceFilter(CallLedger ledger, McpOnceOptions options)
         catch (Exception) { /* database unreachable: stop renewing; the lease lapses and fencing takes over */ }
     }
 
-    static CallToolResult Refuse(Claim claim, string key) => claim.Kind switch
+    static CallToolResult Refuse(CallClaim claim, string key) => claim.Kind switch
     {
         ClaimKind.Completed => Replay(claim.ResultJson!),
         ClaimKind.InProgress => throw McpOnceErrors.Error(McpOnceErrors.InProgress, $"Call '{key}' is in progress elsewhere; retry with the same key."),
@@ -138,6 +138,6 @@ public sealed class McpOnceFilter(CallLedger ledger, McpOnceOptions options)
     }
 
     /// <summary>Keys are per caller: one tenant cannot read another's stored result by guessing a key.</summary>
-    static string ScopeOf(ClaimsPrincipal? user) =>
+    internal static string ScopeOf(ClaimsPrincipal? user) =>
         user?.FindFirst(ClaimTypes.NameIdentifier)?.Value ?? user?.FindFirst("sub")?.Value ?? "anonymous";
 }

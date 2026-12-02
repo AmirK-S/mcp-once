@@ -43,7 +43,7 @@ for (var i = 0; i < randomKills; i++)
 }
 
 // 3. Latency overhead on the happy path: one instance, sequential calls, a fresh key per call.
-var latency = new List<object>();
+var latency = new List<Latency>();
 foreach (var mode in new[] { false, true })
 {
     await bed.ResetAsync();
@@ -60,7 +60,7 @@ foreach (var mode in new[] { false, true })
             ms[i] = sw.Elapsed.TotalMilliseconds;
         }
         Array.Sort(ms);
-        latency.Add(new { mcpOnce = mode, tool = tool.Name(), calls = latencyCalls, p50 = Pct(ms, 50), p95 = Pct(ms, 95), p99 = Pct(ms, 99), mean = ms.Average() });
+        latency.Add(new Latency(mode, tool.Name(), latencyCalls, Pct(ms, 50), Pct(ms, 95), Pct(ms, 99), ms.Average()));
         Console.WriteLine($"latency {(mode ? "mcponce " : "baseline")} {tool.Name(),-12} p50={Pct(ms, 50):F2} p95={Pct(ms, 95):F2} p99={Pct(ms, 99):F2} ms");
     }
 }
@@ -119,9 +119,9 @@ md.AppendLine("| Tool | p50 without | p50 with | p95 without | p95 with | p99 wi
 md.AppendLine("|---|---|---|---|---|---|---|");
 foreach (var tool in tools)
 {
-    dynamic off = latency.Cast<dynamic>().Single(l => l.tool == tool.Name() && !l.mcpOnce);
-    dynamic on = latency.Cast<dynamic>().Single(l => l.tool == tool.Name() && l.mcpOnce);
-    md.AppendLine(string.Create(CultureInfo.InvariantCulture, $"| `{tool.Name()}` | {off.p50:F2} | {on.p50:F2} | {off.p95:F2} | {on.p95:F2} | {off.p99:F2} | {on.p99:F2} |"));
+    var off = latency.Single(l => l.Tool == tool.Name() && !l.McpOnce);
+    var on = latency.Single(l => l.Tool == tool.Name() && l.McpOnce);
+    md.AppendLine(string.Create(CultureInfo.InvariantCulture, $"| `{tool.Name()}` | {off.P50:F2} | {on.P50:F2} | {off.P95:F2} | {on.P95:F2} | {off.P99:F2} | {on.P99:F2} |"));
 }
 var section = md.ToString();
 await File.WriteAllTextAsync(Path.Combine(root, "results", "RESULTS.md"), "# Measured results\n\n" + section);
@@ -169,3 +169,5 @@ static string FindRoot()
         if (File.Exists(Path.Combine(d.FullName, "McpOnce.slnx"))) return d.FullName;
     throw new DirectoryNotFoundException("McpOnce.slnx not found");
 }
+
+record Latency(bool McpOnce, string Tool, int Calls, double P50, double P95, double P99, double Mean);
