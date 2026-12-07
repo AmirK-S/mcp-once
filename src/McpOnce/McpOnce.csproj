@@ -5,6 +5,16 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <PackageId>McpOnce</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Amir Kellou-Sidhoum</Authors>
+    <PackageProjectUrl>https://github.com/AmirK-S/mcp-once</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/AmirK-S/mcp-once</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <ContinuousIntegrationBuild Condition="'$(Configuration)' == 'Release'">true</ContinuousIntegrationBuild>
     <Description>Idempotent tool calls for the official MCP C# SDK: one effect per logical call across crashes, retries and stateless instances, with an honest guarantee per effect class.</Description>
     <PackageTags>mcp;model-context-protocol;idempotency;exactly-once;agents;ai</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
@@ -15,6 +25,10 @@
   <ItemGroup>
     <PackageReference Include="ModelContextProtocol" Version="2.4.0" />
     <PackageReference Include="Npgsql" Version="11.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
   </ItemGroup>
 
   <ItemGroup>

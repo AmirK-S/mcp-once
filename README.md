@@ -8,28 +8,32 @@ a guarantee stated per kind of side effect instead of a blanket "exactly once".
 MCP has no idempotency key today. When a `tools/call` response is lost, a retry runs the tool again; the
 problem is reproduced in the spec repository
 ([modelcontextprotocol#3394](https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3394)).
-Why the protocol cannot do it alone, and every design decision: [DESIGN.md](DESIGN.md).
+Why the protocol cannot do it alone, and every design decision: [DESIGN.md](https://github.com/AmirK-S/mcp-once/blob/main/DESIGN.md).
 
 ## Guarantees, each with a test that fails when it breaks
 
 | | Guarantee | How | Proof |
 |---|---|---|---|
-| G1 | A tool whose effect is a write to the same Postgres runs **exactly once** across `kill -9` and failover | the effect and the stored result commit in one transaction; the claim is an advisory lock that dies with the connection | [CrashMatrixTests](tests/McpOnce.Tests/CrashMatrixTests.cs) `transfer` rows, [LedgerTests](tests/McpOnce.Tests/LedgerTests.cs) |
+| G1 | A tool whose effect is a write to the same Postgres runs **exactly once** across `kill -9` and failover | the effect and the stored result commit in one transaction; the claim is an advisory lock that dies with the connection | [CrashMatrixTests](https://github.com/AmirK-S/mcp-once/blob/main/tests/McpOnce.Tests/CrashMatrixTests.cs) `transfer` rows, [LedgerTests](https://github.com/AmirK-S/mcp-once/blob/main/tests/McpOnce.Tests/LedgerTests.cs) |
 | G2 | A tool calling an API that deduplicates (payments) makes **one effect** across crashes | a key derived from (caller, key, tool) is forwarded downstream, the same on every instance and retry | `charge_card` rows |
 | G3 | A tool calling an API that cannot deduplicate (SMS) runs **at most once**, and says so | claimed as `executing` before the effect; if the owner dies, retries get `-32043 outcome unknown`, never a second run | `send_sms` rows, `Unkeyed_call_whose_executor_vanished...` |
-| G4 | Concurrent duplicates over several instances make one effect and one answer | non-blocking claim; duplicates get `-32041 in progress` and later the stored result | [ConcurrencyTests](tests/McpOnce.Tests/ConcurrencyTests.cs) `Sixteen_concurrent_duplicates...` |
+| G4 | Concurrent duplicates over several instances make one effect and one answer | non-blocking claim; duplicates get `-32041 in progress` and later the stored result | [ConcurrencyTests](https://github.com/AmirK-S/mcp-once/blob/main/tests/McpOnce.Tests/ConcurrencyTests.cs) `Sixteen_concurrent_duplicates...` |
 | G5 | A slow tool is not taken over while its owner lives; a stalled owner is fenced out | lease renewed while running; takeover bumps a fencing token; results are stored only by the current fence | `Slow_call_is_not_taken_over...`, `Stalled_owner_is_taken_over_and_fenced_out...` |
-| G6 | A key reused with other arguments is refused, and keys are per authenticated caller | canonical fingerprint of tool and arguments; ledger key is (principal, key); unauthenticated callers share one scope | `Key_reused...`, [FingerprintTests](tests/McpOnce.Tests/FingerprintTests.cs), [ScopeTests](tests/McpOnce.Tests/ScopeTests.cs) |
-| G7 | A tool that throws is handled by class: re-run if safe, "outcome unknown" if not | released (fence kept) or marked unknown; `EffectNotPerformedException` for known refusals | [ToolFailureTests](tests/McpOnce.Tests/ToolFailureTests.cs) |
+| G6 | A key reused with other arguments is refused, and keys are per authenticated caller | canonical fingerprint of tool and arguments; ledger key is (principal, key); unauthenticated callers share one scope | `Key_reused...`, [FingerprintTests](https://github.com/AmirK-S/mcp-once/blob/main/tests/McpOnce.Tests/FingerprintTests.cs), [ScopeTests](https://github.com/AmirK-S/mcp-once/blob/main/tests/McpOnce.Tests/ScopeTests.cs) |
+| G7 | A tool that throws is handled by class: re-run if safe, "outcome unknown" if not | released (fence kept) or marked unknown; `EffectNotPerformedException` for known refusals | [ToolFailureTests](https://github.com/AmirK-S/mcp-once/blob/main/tests/McpOnce.Tests/ToolFailureTests.cs) |
 | G8 | The client retries only what the server guards | guarded tools carry `_meta[".../effect"]` in `tools/list`; other tools are never re-sent once sent | `Client_does_not_retry_a_tool_the_server_does_not_guard` |
 | G9 | Without McpOnce, the same scenarios **do** duplicate | the baseline is tested too, so the problem stays proven | `Without_McpOnce_retries_duplicate_effects` |
 
 Every test runs real processes: the sample server is killed with `SIGKILL` at a chosen point or at a random
 moment, a second stateless instance serves the retry, Postgres runs in a container, and fake providers in the
-test process count the real effects. [tools/mutations.py](tools/mutations.py) breaks each guarantee on purpose
+test process count the real effects. [tools/mutations.py](https://github.com/AmirK-S/mcp-once/blob/main/tools/mutations.py) breaks each guarantee on purpose
 and checks that a test fails.
 
 ## Use it
+
+```bash
+dotnet add package McpOnce
+```
 
 Server (ASP.NET Core, official SDK):
 
@@ -70,7 +74,7 @@ var result = await caller.CallAsync("transfer", args, key);
 AIFunction tool = caller.Wrap(mcpClientTool); // hand to FunctionInvokingChatClient
 ```
 
-The full sample is [samples/McpOnce.SampleServer](samples/McpOnce.SampleServer).
+The full sample is [samples/McpOnce.SampleServer](https://github.com/AmirK-S/mcp-once/blob/main/samples/McpOnce.SampleServer).
 
 ## Run it
 
@@ -142,7 +146,7 @@ difference between the columns is the figure to read, not the absolute values.
 - **No retention job** for ledger rows yet.
 - **Not tested end to end:** `RequireKey`, a real authenticated principal through the HTTP pipeline (the scope
   function is unit-tested), and lease renewal through a transient database outage.
-- **Not published on NuGet.** The `_meta` key is vendor-prefixed (`io.github.amirk-s.mcponce/idempotency-key`)
-  until MCP standardizes one.
+- **Version 0.1.0, a first release.** The `_meta` key is vendor-prefixed
+  (`io.github.amirk-s.mcponce/idempotency-key`) until MCP standardizes one.
 
 MIT licence.
